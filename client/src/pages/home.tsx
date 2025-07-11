@@ -170,8 +170,8 @@ export default function Home() {
                       <span className="text-2xl font-bold text-primary">
                         ${cart.price.toLocaleString()}
                       </span>
-                      <Button className="bg-accent hover:bg-accent/90">
-                        View Details
+                      <Button asChild className="bg-accent hover:bg-accent/90">
+                        <Link href={`/vehicle/${cart.id}`}>View Details</Link>
                       </Button>
                     </div>
                   </CardContent>
