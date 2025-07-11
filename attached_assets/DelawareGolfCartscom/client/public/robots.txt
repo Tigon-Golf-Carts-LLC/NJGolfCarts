@@ -1,0 +1,21 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://delawaregolfcarts.com/sitemap.xml
+
+# Allow all search engines to crawl everything
+Allow: /inventory
+Allow: /services
+Allow: /about
+Allow: /contact
+Allow: /vehicle/
+Allow: /images/
+Allow: /attached_assets/
+
+# Block nothing - we want everything indexed
+# Crawl-delay: 1
+
+# Additional sitemaps (if needed in future)
+# Sitemap: https://delawaregolfcarts.com/sitemap-images.xml
+# Sitemap: https://delawaregolfcarts.com/sitemap-vehicles.xml

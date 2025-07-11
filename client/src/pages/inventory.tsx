@@ -17,7 +17,7 @@ export default function Inventory() {
   const { data: carts, isLoading } = useQuery<GolfCart[]>({
     queryKey: ["/api/golf-carts", category],
     queryFn: async () => {
-      const url = category ? `/api/golf-carts?category=${category}` : "/api/golf-carts";
+      const url = category && category !== "all" ? `/api/golf-carts?category=${category}` : "/api/golf-carts";
       const response = await fetch(url);
       if (!response.ok) {
         throw new Error("Failed to fetch golf carts");
@@ -72,7 +72,7 @@ export default function Inventory() {
                 <SelectValue placeholder="Filter by category" />
               </SelectTrigger>
               <SelectContent>
-                <SelectItem value="">All Categories</SelectItem>
+                <SelectItem value="all">All Categories</SelectItem>
                 <SelectItem value="new">New Golf Carts</SelectItem>
                 <SelectItem value="used">Used Golf Carts</SelectItem>
                 <SelectItem value="custom">Custom Golf Carts</SelectItem>
