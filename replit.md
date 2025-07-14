@@ -11,6 +11,11 @@ Preferred communication style: Simple, everyday language.
 ## Recent Changes (January 2025)
 
 ### Latest Updates - January 14, 2025
+- **Email Notifications**: Implemented contact form email system sending to support@tigongolfcarts.com
+  - Added nodemailer integration with console logging for development
+  - Production-ready with multiple SMTP provider options (Gmail, professional services)
+  - All inquiries logged to server console with complete contact details
+  - Includes EMAIL_SETUP.md guide for production email configuration
 - **Updated Contact Form**: Changed interest dropdown options to brand-specific categories
   - New options: DENAGO, EVOLUTION, SWIFT EV, RENTALS, SERVICE
   - Replaced generic categories with brand-focused selections for better customer segmentation

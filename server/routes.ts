@@ -3,6 +3,7 @@ import { createServer, type Server } from "http";
 import { storage } from "./storage";
 import { insertContactInquirySchema } from "@shared/schema";
 import { z } from "zod";
+import { sendContactEmailSimple } from "./email-service";
 
 export async function registerRoutes(app: Express): Promise<Server> {
   // Contact inquiry endpoint
@@ -10,11 +11,22 @@ export async function registerRoutes(app: Express): Promise<Server> {
     try {
       const validatedData = insertContactInquirySchema.parse(req.body);
       const inquiry = await storage.createContactInquiry(validatedData);
-      res.json({ success: true, inquiry });
+      
+      // Send email notification
+      const emailResult = await sendContactEmailSimple(validatedData);
+      
+      res.json({ 
+        success: true, 
+        inquiry,
+        emailSent: emailResult.success,
+        emailMethod: emailResult.method,
+        previewUrl: emailResult.previewUrl
+      });
     } catch (error) {
       if (error instanceof z.ZodError) {
         res.status(400).json({ error: "Invalid form data", details: error.errors });
       } else {
+        console.error('Contact form error:', error);
         res.status(500).json({ error: "Failed to submit inquiry" });
       }
     }
