@@ -104,9 +104,9 @@ export default function ContactSection() {
                   <div>
                     <div className="font-semibold text-neutral-dark">Hours</div>
                     <div className="text-gray-600">
-                      Mon-Fri: 8AM-6PM<br />
+                      Mon-Fri: 9AM-5PM<br />
                       Sat: 9AM-5PM<br />
-                      Sun: 11AM-4PM
+                      Sun: Closed
                     </div>
                   </div>
                 </div>

@@ -52,13 +52,13 @@ export default function Footer() {
                 123 Golf Cart Lane<br />
                 Newark, NJ 07102
               </div>
-              <div>Phone: (302) 555-0123</div>
+              <div>Phone: 1-844-844-6638</div>
               <div>Email: info@njgolfcarts.com</div>
               <div>
                 <strong className="text-white">Hours:</strong><br />
-                Mon-Fri: 8AM-6PM<br />
+                Mon-Fri: 9AM-5PM<br />
                 Sat: 9AM-5PM<br />
-                Sun: 11AM-4PM
+                Sun: Closed
               </div>
             </div>
           </div>

@@ -94,9 +94,9 @@ export default function Navigation() {
               </Link>
             ))}
             <div className="pt-2 border-t border-gray-200">
-              <a href="tel:(302) 555-0123" className="block py-2 text-primary font-semibold">
+              <a href="tel:1-844-844-6638" className="block py-2 text-primary font-semibold">
                 <Phone className="inline w-4 h-4 mr-2" />
-                (302) 555-0123
+                1-844-844-6638
               </a>
             </div>
           </nav>

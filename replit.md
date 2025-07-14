@@ -11,6 +11,10 @@ Preferred communication style: Simple, everyday language.
 ## Recent Changes (January 2025)
 
 ### Latest Updates - January 14, 2025
+- **Updated Contact Information**: Changed all phone numbers site-wide to 1-844-844-6638
+  - Updated navigation header, footer, contact page, vehicle detail pages, hero section, and announcement banner
+  - Changed business hours to Mon-Fri 9AM-5PM, Sat 9AM-5PM, Sun Closed across all pages
+  - Updated contact information consistently throughout the application
 - **Dealership Source Links**: Added "View Dealership Source" CTA button to all vehicle pages
   - Links to authentic tigongolfcarts.com product pages for each vehicle
   - Comprehensive mapping of all 36 Evolution and Denago models to their source URLs

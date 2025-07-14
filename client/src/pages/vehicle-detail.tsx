@@ -446,7 +446,7 @@ export default function VehicleDetail() {
               <Link href="/contact">Get Quote</Link>
             </Button>
             <Button asChild size="lg" variant="outline" className="bg-white text-primary hover:bg-gray-100">
-              <a href="tel:(302) 555-0123">
+              <a href="tel:1-844-844-6638">
                 <Phone className="w-4 h-4 mr-2" />
                 Call Now
               </a>

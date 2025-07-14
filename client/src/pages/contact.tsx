@@ -89,7 +89,7 @@ export default function Contact() {
                   <Phone className="h-5 w-5 text-accent mr-3" />
                   <div>
                     <div className="font-semibold text-neutral-dark">Phone</div>
-                    <div className="text-gray-600">(302) 555-0123</div>
+                    <div className="text-gray-600">1-844-844-6638</div>
                   </div>
                 </div>
 
@@ -106,9 +106,9 @@ export default function Contact() {
                   <div>
                     <div className="font-semibold text-neutral-dark">Hours</div>
                     <div className="text-gray-600">
-                      Mon-Fri: 8AM-6PM<br />
+                      Mon-Fri: 9AM-5PM<br />
                       Sat: 9AM-5PM<br />
-                      Sun: 11AM-4PM
+                      Sun: Closed
                     </div>
                   </div>
                 </div>
