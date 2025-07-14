@@ -49,7 +49,7 @@ export default function Home() {
             </div>
             <div className="text-center">
               <img 
-                src="/attached_assets/D6-XT6-4wd-color-PORTIMAO-BLUE_1752523769217.png"
+                src="/D6-XT6-4wd-color-PORTIMAO-BLUE.png"
                 alt="NJ Golf Carts - Evolution D6 XT6 4WD Golf Cart"
                 className="rounded-lg shadow-2xl mx-auto max-w-full h-auto"
               />
