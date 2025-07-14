@@ -11,6 +11,11 @@ Preferred communication style: Simple, everyday language.
 ## Recent Changes (January 2025)
 
 ### Latest Updates - January 14, 2025
+- **Comprehensive XML Sitemap**: Created complete sitemap.xml including all pages, vehicle pages, and business locations
+  - Included all 35+ vehicle models with SEO-friendly URLs and image tags
+  - Added proper priority levels and change frequencies for optimal SEO
+  - Integrated image sitemap tags for all vehicle photos with titles and captions
+  - Added all 5 dealership locations with proper metadata
 - **Golf Cart Rentals Page**: Added comprehensive rentals page with flexible pricing plans
   - Three cart types: 4-seater, 6-seater, and utility golf carts
   - Four rental periods: Daily, 3-day, weekly, and monthly with progressive savings
