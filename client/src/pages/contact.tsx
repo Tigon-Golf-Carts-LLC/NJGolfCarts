@@ -76,64 +76,88 @@ export default function Contact() {
 
           <div className="mt-16 bg-neutral-light rounded-lg p-8">
             <h2 className="text-3xl font-bold text-neutral-dark text-center mb-8">
-              Visit Our Location
+              Visit Our Locations
             </h2>
-            <div className="grid md:grid-cols-2 gap-8">
-              <div className="space-y-4">
-                <div className="flex items-center">
-                  <MapPin className="h-5 w-5 text-accent mr-3" />
-                  <div>
-                    <div className="font-semibold text-neutral-dark">Address</div>
-                    <div className="text-gray-600">
-                      123 Golf Cart Lane<br />
-                      Newark, NJ 07102
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+              
+              {/* Ocean View Location */}
+              <Card className="p-6">
+                <h3 className="text-xl font-semibold text-neutral-dark mb-4">Ocean View</h3>
+                <div className="space-y-3">
+                  <div className="flex items-start">
+                    <MapPin className="h-5 w-5 text-accent mr-3 mt-0.5" />
+                    <div>
+                      <div className="text-gray-600">101 NJ-50, Ocean View, NJ 08230</div>
                     </div>
                   </div>
-                </div>
-
-                <div className="flex items-center">
-                  <Phone className="h-5 w-5 text-accent mr-3" />
-                  <div>
-                    <div className="font-semibold text-neutral-dark">Phone</div>
-                    <div className="text-gray-600">1-844-844-6638</div>
-                  </div>
-                </div>
-
-                <div className="flex items-center">
-                  <Mail className="h-5 w-5 text-accent mr-3" />
-                  <div>
-                    <div className="font-semibold text-neutral-dark">Email</div>
-                    <div className="text-gray-600">info@njgolfcarts.com</div>
-                  </div>
-                </div>
-
-                <div className="flex items-center">
-                  <Clock className="h-5 w-5 text-accent mr-3" />
-                  <div>
-                    <div className="font-semibold text-neutral-dark">Hours</div>
-                    <div className="text-gray-600">
-                      Mon-Fri: 9AM-5PM<br />
-                      Sat: 9AM-5PM<br />
-                      Sun: Closed
+                  <div className="flex items-center">
+                    <Phone className="h-5 w-5 text-accent mr-3" />
+                    <div>
+                      <a href="tel:609-840-0404" className="text-primary font-semibold">609-840-0404</a>
                     </div>
                   </div>
+                  <div className="flex items-center">
+                    <Clock className="h-5 w-5 text-accent mr-3" />
+                    <div className="text-gray-600 text-sm">Mon-Fri: 9AM-5PM, Sat: 9AM-5PM, Sun: Closed</div>
+                  </div>
                 </div>
-              </div>
+              </Card>
 
-              <div>
-                <h3 className="text-xl font-semibold text-neutral-dark mb-4">
-                  Directions
-                </h3>
-                <p className="text-gray-600 mb-4">
-                  We're conveniently located in Newark, New Jersey, easily accessible from major highways
-                  and serving customers throughout the state.
-                </p>
-                <p className="text-gray-600">
-                  <strong>From I-95:</strong> Take Exit 68 toward Newark, follow signs to Golf Cart Lane.
-                  <br />
-                  <strong>From Route 1:</strong> Head north on Route 1, turn right on Golf Cart Lane.
-                </p>
-              </div>
+              {/* Bayville Location */}
+              <Card className="p-6">
+                <h3 className="text-xl font-semibold text-neutral-dark mb-4">Bayville</h3>
+                <div className="space-y-3">
+                  <div className="flex items-start">
+                    <MapPin className="h-5 w-5 text-accent mr-3 mt-0.5" />
+                    <div>
+                      <div className="text-gray-600">155 Atlantic City Blvd, Bayville, NJ 08721</div>
+                    </div>
+                  </div>
+                  <div className="flex items-center">
+                    <Phone className="h-5 w-5 text-accent mr-3" />
+                    <div>
+                      <a href="tel:732-908-7166" className="text-primary font-semibold">(732) 908-7166</a>
+                    </div>
+                  </div>
+                  <div className="flex items-center">
+                    <Clock className="h-5 w-5 text-accent mr-3" />
+                    <div className="text-gray-600 text-sm">Mon-Fri: 9AM-5PM, Sat: 9AM-5PM, Sun: Closed</div>
+                  </div>
+                </div>
+              </Card>
+
+              {/* Pleasantville Location */}
+              <Card className="p-6">
+                <h3 className="text-xl font-semibold text-neutral-dark mb-4">Pleasantville</h3>
+                <div className="space-y-3">
+                  <div className="flex items-start">
+                    <MapPin className="h-5 w-5 text-accent mr-3 mt-0.5" />
+                    <div>
+                      <div className="text-gray-600">7000 Black Horse Pike, Pleasantville, NJ 08232</div>
+                    </div>
+                  </div>
+                  <div className="flex items-center">
+                    <Phone className="h-5 w-5 text-accent mr-3" />
+                    <div>
+                      <a href="tel:640-444-3094" className="text-primary font-semibold">640-444-3094</a>
+                    </div>
+                  </div>
+                  <div className="flex items-center">
+                    <Clock className="h-5 w-5 text-accent mr-3" />
+                    <div className="text-gray-600 text-sm">Mon-Fri: 9AM-5PM, Sat: 9AM-5PM, Sun: Closed</div>
+                  </div>
+                </div>
+              </Card>
+            </div>
+            
+            <div className="mt-8 text-center">
+              <p className="text-gray-600 mb-4">
+                We have multiple locations throughout New Jersey to serve you better. Each location offers full sales, service, and parts support.
+              </p>
+              <p className="text-gray-600">
+                <strong>Main Contact:</strong> <a href="tel:1-844-844-6638" className="text-primary font-semibold">1-844-844-6638</a> | 
+                <strong> Email:</strong> <a href="mailto:info@njgolfcarts.com" className="text-primary">info@njgolfcarts.com</a>
+              </p>
             </div>
           </div>
         </div>

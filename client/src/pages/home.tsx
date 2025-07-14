@@ -248,37 +248,56 @@ export default function Home() {
             </p>
           </div>
           
-          <div className="grid md:grid-cols-3 gap-8">
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-8">
+            {/* Ocean View Location */}
             <Card className="text-center">
               <CardContent className="p-6">
-                <Phone className="w-12 h-12 text-primary mx-auto mb-4" />
-                <h3 className="text-xl font-semibold mb-2">Call Us</h3>
-                <p className="text-gray-600 mb-4">Speak with our experts</p>
-                <a href="tel:1-844-844-6638" className="text-primary font-semibold text-lg">
-                  1-844-844-6638
+                <MapPin className="w-12 h-12 text-primary mx-auto mb-4" />
+                <h3 className="text-xl font-semibold mb-2">Ocean View</h3>
+                <p className="text-gray-600 mb-2">101 NJ-50, Ocean View, NJ 08230</p>
+                <a href="tel:609-840-0404" className="text-primary font-semibold">
+                  609-840-0404
                 </a>
               </CardContent>
             </Card>
             
+            {/* Bayville Location */}
             <Card className="text-center">
               <CardContent className="p-6">
                 <MapPin className="w-12 h-12 text-primary mx-auto mb-4" />
-                <h3 className="text-xl font-semibold mb-2">Visit Us</h3>
-                <p className="text-gray-600 mb-4">Come see our showroom</p>
-                <p className="text-gray-700">123 Golf Cart Lane<br />Newark, NJ 07102</p>
+                <h3 className="text-xl font-semibold mb-2">Bayville</h3>
+                <p className="text-gray-600 mb-2">155 Atlantic City Blvd, Bayville, NJ 08721</p>
+                <a href="tel:732-908-7166" className="text-primary font-semibold">
+                  (732) 908-7166
+                </a>
               </CardContent>
             </Card>
             
+            {/* Pleasantville Location */}
             <Card className="text-center">
               <CardContent className="p-6">
-                <Users className="w-12 h-12 text-primary mx-auto mb-4" />
-                <h3 className="text-xl font-semibold mb-2">Get Quote</h3>
-                <p className="text-gray-600 mb-4">Free consultation</p>
-                <Button asChild className="bg-accent hover:bg-accent/90">
-                  <Link href="/contact">Contact Us</Link>
-                </Button>
+                <MapPin className="w-12 h-12 text-primary mx-auto mb-4" />
+                <h3 className="text-xl font-semibold mb-2">Pleasantville</h3>
+                <p className="text-gray-600 mb-2">7000 Black Horse Pike, Pleasantville, NJ 08232</p>
+                <a href="tel:640-444-3094" className="text-primary font-semibold">
+                  640-444-3094
+                </a>
               </CardContent>
             </Card>
+          </div>
+          
+          <div className="text-center bg-gray-50 rounded-lg p-6">
+            <h3 className="text-2xl font-bold mb-4">Main Contact</h3>
+            <p className="text-gray-600 mb-4">For general inquiries and support</p>
+            <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
+              <a href="tel:1-844-844-6638" className="text-primary font-semibold text-xl">
+                1-844-844-6638
+              </a>
+              <span className="text-gray-400 hidden sm:block">|</span>
+              <Button asChild className="bg-accent hover:bg-accent/90">
+                <Link href="/contact">Contact Us</Link>
+              </Button>
+            </div>
           </div>
         </div>
       </section>
