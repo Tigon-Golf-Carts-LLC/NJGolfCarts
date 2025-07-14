@@ -10,12 +10,11 @@ import Footer from "@/components/footer";
 import type { GolfCart } from "@shared/schema";
 
 export default function VehicleDetail() {
-  const { id } = useParams<{ id: string }>();
-  const golfCartId = parseInt(id || "0");
+  const { slug } = useParams<{ slug: string }>();
 
   const { data: golfCart, isLoading, error } = useQuery<GolfCart>({
-    queryKey: ["/api/golf-carts", golfCartId],
-    queryFn: () => fetch(`/api/golf-carts/${golfCartId}`).then(res => res.json()),
+    queryKey: ["/api/golf-carts/slug", slug],
+    queryFn: () => fetch(`/api/golf-carts/slug/${slug}`).then(res => res.json()),
   });
 
   if (isLoading) {

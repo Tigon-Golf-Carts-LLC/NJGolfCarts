@@ -43,11 +43,26 @@ export async function registerRoutes(app: Express): Promise<Server> {
     }
   });
 
-  // Get specific golf cart
+  // Get specific golf cart by ID (legacy support)
   app.get("/api/golf-carts/:id", async (req, res) => {
     try {
       const id = parseInt(req.params.id);
       const cart = await storage.getGolfCart(id);
+      if (cart) {
+        res.json(cart);
+      } else {
+        res.status(404).json({ error: "Golf cart not found" });
+      }
+    } catch (error) {
+      res.status(500).json({ error: "Failed to fetch golf cart" });
+    }
+  });
+
+  // Get specific golf cart by slug (name-based URL)
+  app.get("/api/golf-carts/slug/:slug", async (req, res) => {
+    try {
+      const slug = req.params.slug;
+      const cart = await storage.getGolfCartBySlug(slug);
       if (cart) {
         res.json(cart);
       } else {

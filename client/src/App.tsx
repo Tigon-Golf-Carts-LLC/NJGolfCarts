@@ -21,7 +21,7 @@ function Router() {
       <Route path="/financing" component={Financing} />
       <Route path="/about" component={About} />
       <Route path="/contact" component={Contact} />
-      <Route path="/vehicle/:id" component={VehicleDetail} />
+      <Route path="/vehicle/:slug" component={VehicleDetail} />
       <Route component={NotFound} />
     </Switch>
   );

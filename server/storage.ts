@@ -1,5 +1,15 @@
 import type { InsertUser, User, InsertContactInquiry, ContactInquiry, InsertGolfCart, GolfCart } from "@shared/schema";
 
+// Helper function to create URL-friendly slugs
+function createSlug(title: string): string {
+  return title
+    .toLowerCase()
+    .replace(/[^a-z0-9\s-]/g, '')
+    .replace(/\s+/g, '-')
+    .replace(/-+/g, '-')
+    .trim();
+}
+
 export interface IStorage {
   getUser(id: number): Promise<User | undefined>;
   getUserByUsername(username: string): Promise<User | undefined>;
@@ -9,6 +19,7 @@ export interface IStorage {
   getAllGolfCarts(): Promise<GolfCart[]>;
   getGolfCartsByCategory(category: string): Promise<GolfCart[]>;
   getGolfCart(id: number): Promise<GolfCart | undefined>;
+  getGolfCartBySlug(slug: string): Promise<GolfCart | undefined>;
 }
 
 export class MemStorage implements IStorage {
@@ -415,6 +426,11 @@ export class MemStorage implements IStorage {
 
   async getGolfCart(id: number): Promise<GolfCart | undefined> {
     return this.golfCarts.get(id);
+  }
+
+  async getGolfCartBySlug(slug: string): Promise<GolfCart | undefined> {
+    const allCarts = Array.from(this.golfCarts.values());
+    return allCarts.find(cart => createSlug(cart.title) === slug);
   }
 }
 

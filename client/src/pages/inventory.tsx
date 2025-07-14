@@ -6,6 +6,7 @@ import Footer from "@/components/footer";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
+import { createSlug } from "@/lib/utils";
 import type { GolfCart } from "@shared/schema";
 
 export default function Inventory() {
@@ -109,7 +110,7 @@ export default function Inventory() {
                         ${cart.price.toLocaleString()}
                       </span>
                       <Button asChild className="bg-accent hover:bg-accent/90">
-                        <Link href={`/vehicle/${cart.id}`}>View Details</Link>
+                        <Link href={`/vehicle/${createSlug(cart.title)}`}>View Details</Link>
                       </Button>
                     </div>
                   </div>

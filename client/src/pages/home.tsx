@@ -7,6 +7,7 @@ import { Star, Wrench, Percent, Leaf, Award, Users, MapPin, Phone } from "lucide
 import Navigation from "@/components/navigation";
 import Footer from "@/components/footer";
 import BrandsSection from "@/components/brands-section";
+import { createSlug } from "@/lib/utils";
 import type { GolfCart } from "@shared/schema";
 
 export default function Home() {
@@ -171,7 +172,7 @@ export default function Home() {
                         ${cart.price.toLocaleString()}
                       </span>
                       <Button asChild className="bg-accent hover:bg-accent/90">
-                        <Link href={`/vehicle/${cart.id}`}>View Details</Link>
+                        <Link href={`/vehicle/${createSlug(cart.title)}`}>View Details</Link>
                       </Button>
                     </div>
                   </CardContent>

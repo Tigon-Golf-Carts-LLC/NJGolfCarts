@@ -11,6 +11,10 @@ Preferred communication style: Simple, everyday language.
 ## Recent Changes (January 2025)
 
 ### Latest Updates - January 14, 2025
+- **SEO-Friendly URLs**: Changed vehicle page URLs from numeric IDs to vehicle names
+  - Example: `/vehicle/1` → `/vehicle/evolution-d5-maverick-4-plus`
+  - Added slug generation utility function for URL-friendly names
+  - Updated all vehicle links throughout the application
 - **Inventory Cleanup**: Removed all used and custom vehicle categories per user request
 - **Evolution Classic 4 Pro Image Fix**: Corrected image path issue for proper display
 - **Category Filtering**: Updated inventory page to only show "New Golf Carts" category
@@ -84,7 +88,8 @@ Preferred communication style: Simple, everyday language.
 - `POST /api/contact` - Submit contact inquiries
 - `GET /api/golf-carts/featured` - Get featured golf carts
 - `GET /api/golf-carts` - Get all golf carts with optional category filtering
-- `GET /api/golf-carts/:id` - Get specific golf cart details
+- `GET /api/golf-carts/:id` - Get specific golf cart details (legacy support)
+- `GET /api/golf-carts/slug/:slug` - Get specific golf cart by URL-friendly name
 
 ### Pages
 - **Home**: Hero section with featured inventory and services
