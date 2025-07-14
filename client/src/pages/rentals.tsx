@@ -2,6 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Check, Phone, Users, Truck, Calendar } from "lucide-react";
+import Navigation from "@/components/navigation";
 import Footer from "@/components/footer";
 import SEOHead from "@/components/seo-head";
 
@@ -150,6 +151,7 @@ export default function Rentals() {
         title="Golf Cart Rentals - Daily, Weekly & Monthly | NJ Golf Carts"
         description="Rent golf carts in New Jersey with flexible daily, weekly, and monthly plans. 4-seater, 6-seater, and utility carts available. Free delivery within 10 miles."
       />
+      <Navigation />
       
       <div className="bg-gradient-to-r from-primary to-primary-dark text-white py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
