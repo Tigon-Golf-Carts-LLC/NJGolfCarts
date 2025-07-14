@@ -73,17 +73,6 @@ export default function ContactSection() {
 
               <div className="space-y-4 mb-8">
                 <div className="flex items-center">
-                  <MapPin className="h-5 w-5 text-accent mr-4" />
-                  <div>
-                    <div className="font-semibold text-neutral-dark">Address</div>
-                    <div className="text-gray-600">
-                      123 Golf Cart Lane<br />
-                      Newark, NJ 07102
-                    </div>
-                  </div>
-                </div>
-
-                <div className="flex items-center">
                   <Phone className="h-5 w-5 text-accent mr-4" />
                   <div>
                     <div className="font-semibold text-neutral-dark">Phone</div>
