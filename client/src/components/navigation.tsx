@@ -54,8 +54,8 @@ export default function Navigation() {
           <div className="hidden lg:flex items-center space-x-4">
             <div className="text-right">
               <p className="text-sm text-gray-600">Call Now</p>
-              <a href="tel:(302) 555-0123" className="text-primary font-semibold">
-                (302) 555-0123
+              <a href="tel:1-844-844-6638" className="text-primary font-semibold">
+                1-844-844-6638
               </a>
             </div>
             <Button asChild className="bg-accent hover:bg-accent/90">

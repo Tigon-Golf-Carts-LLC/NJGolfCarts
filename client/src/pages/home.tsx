@@ -243,8 +243,8 @@ export default function Home() {
                 <Phone className="w-12 h-12 text-primary mx-auto mb-4" />
                 <h3 className="text-xl font-semibold mb-2">Call Us</h3>
                 <p className="text-gray-600 mb-4">Speak with our experts</p>
-                <a href="tel:(302) 555-0123" className="text-primary font-semibold text-lg">
-                  (302) 555-0123
+                <a href="tel:1-844-844-6638" className="text-primary font-semibold text-lg">
+                  1-844-844-6638
                 </a>
               </CardContent>
             </Card>
