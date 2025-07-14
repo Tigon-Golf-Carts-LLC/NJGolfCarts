@@ -66,21 +66,6 @@ export default function VehicleDetail() {
     if (isEvolution) {
       if (golfCart.title.includes("D6")) {
         return {
-          topSpeed: "25 mph",
-          range: "45-60 miles",
-          chargingTime: "6-8 hours",
-          motorType: "AC Electric Motor",
-          length: "95 inches",
-          width: "48 inches",
-          height: "72 inches",
-          wheelbase: "66 inches",
-          seating: golfCart.title.includes("6") ? "6 passengers" : "4 passengers",
-          payload: "1000 lbs",
-          groundClearance: "8 inches",
-          batteryType: "Lithium Ion"
-        };
-      } else if (golfCart.title.includes("D5")) {
-        return {
           topSpeed: "19 mph",
           range: "30-45 miles",
           chargingTime: "6-8 hours",
@@ -90,6 +75,28 @@ export default function VehicleDetail() {
           height: "72 inches",
           wheelbase: "66 inches",
           seating: golfCart.title.includes("6") ? "6 passengers" : "4 passengers",
+          payload: "800 lbs",
+          groundClearance: "6 inches",
+          batteryType: "Lithium Ion"
+        };
+      } else if (golfCart.title.includes("D5")) {
+        const getSeating = () => {
+          if (golfCart.title.includes("6")) return "6 passengers";
+          if (golfCart.title.includes("4+2")) return "6 passengers (4+2)";
+          if (golfCart.title.includes("2+2")) return "4 passengers (2+2)";
+          if (golfCart.title.includes("4")) return "4 passengers";
+          return "4 passengers";
+        };
+        return {
+          topSpeed: "19 mph",
+          range: "30-45 miles",
+          chargingTime: "6-8 hours",
+          motorType: "AC Electric Motor",
+          length: "95 inches",
+          width: "48 inches",
+          height: "72 inches",
+          wheelbase: "66 inches",
+          seating: getSeating(),
           payload: "800 lbs",
           groundClearance: "6 inches",
           batteryType: "Lead Acid"
@@ -126,16 +133,22 @@ export default function VehicleDetail() {
         };
       }
     } else if (isDenago) {
+      const getSeating = () => {
+        if (golfCart.title.includes("XXL")) return "8 passengers";
+        if (golfCart.title.includes("6")) return "6 passengers";
+        if (golfCart.title.includes("4")) return "4 passengers";
+        return "2-4 passengers";
+      };
       return {
         topSpeed: "25 mph",
         range: "40-60 miles",
         chargingTime: "6-8 hours",
         motorType: "AC Electric Motor",
-        length: "98 inches",
-        width: "50 inches",
+        length: "95 inches",
+        width: "48 inches",
         height: "74 inches",
         wheelbase: "68 inches",
-        seating: golfCart.title.includes("XXL") ? "8 passengers" : golfCart.title.includes("6") ? "6 passengers" : "4 passengers",
+        seating: getSeating(),
         payload: "1200 lbs",
         groundClearance: "8 inches",
         batteryType: "Lithium Ion"
