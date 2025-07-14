@@ -8,6 +8,7 @@ interface SEOHeadProps {
   ogDescription?: string;
   ogImage?: string;
   ogUrl?: string;
+  vehicleImage?: string;
 }
 
 export default function SEOHead({
@@ -16,8 +17,9 @@ export default function SEOHead({
   keywords = "golf cart, New Jersey, DENAGO, EVOLUTION, electric vehicle, golf cart sales, golf cart service, Newark New Jersey",
   ogTitle,
   ogDescription,
-  ogImage = "https://njgolfcarts.com/images/njgolfcarts-logo.png",
-  ogUrl = "https://njgolfcarts.com"
+  ogImage = "/favicon.png",
+  ogUrl = "https://njgolfcarts.com",
+  vehicleImage
 }: SEOHeadProps) {
   
   useEffect(() => {
@@ -41,6 +43,32 @@ export default function SEOHead({
       meta.setAttribute('content', content);
     };
 
+    // Update favicon
+    const updateFavicon = () => {
+      const faviconUrl = '/favicon.png';
+      
+      // Remove existing favicon links
+      const existingFavicons = document.querySelectorAll('link[rel*="icon"]');
+      existingFavicons.forEach(link => link.remove());
+      
+      // Add new favicon links using the NJ Golf Carts logo
+      const faviconLinks = [
+        { rel: 'icon', type: 'image/png', href: faviconUrl },
+        { rel: 'icon', type: 'image/png', sizes: '32x32', href: faviconUrl },
+        { rel: 'icon', type: 'image/png', sizes: '16x16', href: faviconUrl },
+        { rel: 'apple-touch-icon', sizes: '180x180', href: faviconUrl },
+        { rel: 'shortcut icon', href: faviconUrl }
+      ];
+      
+      faviconLinks.forEach(linkConfig => {
+        const link = document.createElement('link');
+        Object.entries(linkConfig).forEach(([key, value]) => {
+          link.setAttribute(key, value);
+        });
+        document.head.appendChild(link);
+      });
+    };
+
     // Standard meta tags
     updateMetaTag('description', description);
     updateMetaTag('keywords', keywords);
@@ -50,10 +78,13 @@ export default function SEOHead({
     updateMetaTag('theme-color', '#FDD835');
     updateMetaTag('msapplication-TileColor', '#FDD835');
     
+    // Determine image for OpenGraph - use vehicle image if provided, otherwise default
+    const socialImage = vehicleImage || ogImage;
+    
     // Open Graph tags
     updateMetaTag('og:title', ogTitle || title, true);
     updateMetaTag('og:description', ogDescription || description, true);
-    updateMetaTag('og:image', ogImage, true);
+    updateMetaTag('og:image', socialImage, true);
     updateMetaTag('og:url', ogUrl, true);
     updateMetaTag('og:type', 'website', true);
     updateMetaTag('og:site_name', 'NJ Golf Carts', true);
@@ -63,7 +94,7 @@ export default function SEOHead({
     updateMetaTag('twitter:card', 'summary_large_image');
     updateMetaTag('twitter:title', ogTitle || title);
     updateMetaTag('twitter:description', ogDescription || description);
-    updateMetaTag('twitter:image', ogImage);
+    updateMetaTag('twitter:image', socialImage);
     
     // Business information
     updateMetaTag('business:contact_data:locality', 'Newark');
@@ -72,7 +103,10 @@ export default function SEOHead({
     updateMetaTag('business:contact_data:phone_number', '1-844-844-6638');
     updateMetaTag('business:contact_data:email', 'info@njgolfcarts.com');
     
-  }, [title, description, keywords, ogTitle, ogDescription, ogImage, ogUrl]);
+    // Update favicon
+    updateFavicon();
+    
+  }, [title, description, keywords, ogTitle, ogDescription, ogImage, ogUrl, vehicleImage]);
 
   return null;
 }

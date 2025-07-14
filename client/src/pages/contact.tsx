@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import Navigation from "@/components/navigation";
 import Footer from "@/components/footer";
+import SEOHead from "@/components/seo-head";
 import ContactSection from "@/components/contact-section";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { MapPin, Phone, Mail, Clock, Car, Wrench, DollarSign, Users } from "lucide-react";
@@ -35,6 +36,11 @@ export default function Contact() {
 
   return (
     <div>
+      <SEOHead
+        title="Contact NJ Golf Carts - Sales, Service & Support | 1-844-844-6638"
+        description="Contact NJ Golf Carts for sales, service, and support. Call 1-844-844-6638 or visit our Newark location. Mon-Fri 9AM-5PM, Sat 9AM-5PM."
+        keywords="contact NJ Golf Carts, phone number, location, hours, Newark New Jersey"
+      />
       <Navigation />
       <div className="pt-20 pb-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

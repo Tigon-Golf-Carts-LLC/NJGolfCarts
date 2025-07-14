@@ -3,6 +3,7 @@ import { useQuery } from "@tanstack/react-query";
 import { Link } from "wouter";
 import Navigation from "@/components/navigation";
 import Footer from "@/components/footer";
+import SEOHead from "@/components/seo-head";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
@@ -48,6 +49,11 @@ export default function Inventory() {
 
   return (
     <div>
+      <SEOHead
+        title="Golf Cart Inventory - New Electric Golf Carts | NJ Golf Carts"
+        description="Browse our complete inventory of new electric golf carts from Evolution and Denago. Premium quality golf carts with expert service in New Jersey."
+        keywords="golf cart inventory, new golf carts, electric golf carts, Evolution, Denago, New Jersey"
+      />
       <Navigation />
       <div className="pt-20 pb-16 bg-neutral-light">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

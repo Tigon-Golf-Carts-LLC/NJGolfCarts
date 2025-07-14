@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import Navigation from "@/components/navigation";
 import Footer from "@/components/footer";
+import SEOHead from "@/components/seo-head";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { ShoppingCart, Wrench, Palette, Settings, Phone, ArrowRight } from "lucide-react";
@@ -63,6 +64,11 @@ export default function Services() {
 
   return (
     <div>
+      <SEOHead
+        title="Golf Cart Services - Sales, Repair & Accessories | NJ Golf Carts"
+        description="Professional golf cart services in New Jersey including sales, repairs, accessories, and custom modifications. Expert technicians and quality parts."
+        keywords="golf cart service, golf cart repair, golf cart accessories, New Jersey, professional service"
+      />
       <Navigation />
       <div className="pt-20 pb-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

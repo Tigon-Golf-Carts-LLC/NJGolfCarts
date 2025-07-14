@@ -2,6 +2,7 @@ import { useEffect } from "react";
 import Navigation from "@/components/navigation";
 import Footer from "@/components/footer";
 import FinancingSection from "@/components/financing-section";
+import SEOHead from "@/components/seo-head";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { CheckCircle, DollarSign, CreditCard, FileText } from "lucide-react";
@@ -39,6 +40,11 @@ export default function Financing() {
 
   return (
     <div>
+      <SEOHead
+        title="Golf Cart Financing - 0% APR Available | NJ Golf Carts"
+        description="Flexible golf cart financing with 0% APR on qualified purchases. Quick approval process and terms up to 60 months. Get pre-approved today."
+        keywords="golf cart financing, 0% APR, flexible terms, New Jersey, pre-approved"
+      />
       <Navigation />
       <div className="pt-20 pb-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

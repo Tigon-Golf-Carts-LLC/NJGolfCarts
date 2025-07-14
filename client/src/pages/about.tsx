@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import Navigation from "@/components/navigation";
 import Footer from "@/components/footer";
+import SEOHead from "@/components/seo-head";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Award, Users, MapPin, Clock, ArrowRight } from "lucide-react";
@@ -38,6 +39,11 @@ export default function About() {
 
   return (
     <div>
+      <SEOHead
+        title="About NJ Golf Carts - New Jersey's Premier Golf Cart Dealership"
+        description="Learn about NJ Golf Carts, New Jersey's trusted golf cart dealership with 15+ years of experience, 500+ happy customers, and exceptional service."
+        keywords="about NJ Golf Carts, golf cart dealership, New Jersey, experience, quality service"
+      />
       <Navigation />
       <div className="pt-20 pb-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

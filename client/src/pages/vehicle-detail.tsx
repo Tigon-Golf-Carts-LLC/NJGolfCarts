@@ -7,6 +7,7 @@ import { Separator } from "@/components/ui/separator";
 import { Star, Wrench, Percent, Leaf, Phone, ArrowLeft, Zap, Shield, Gauge, Users, ExternalLink } from "lucide-react";
 import Navigation from "@/components/navigation";
 import Footer from "@/components/footer";
+import SEOHead from "@/components/seo-head";
 import { getDealershipSourceUrl } from "@/lib/utils";
 import type { GolfCart } from "@shared/schema";
 
@@ -175,6 +176,14 @@ export default function VehicleDetail() {
 
   return (
     <div className="min-h-screen">
+      <SEOHead
+        title={`${golfCart.title} - Electric Golf Cart | NJ Golf Carts`}
+        description={`${golfCart.title} - ${golfCart.description} Starting at $${golfCart.price.toLocaleString()}. Premium electric golf cart with authentic specifications and expert service in New Jersey.`}
+        keywords={`${golfCart.title}, electric golf cart, New Jersey, ${isEvolution ? 'EVOLUTION' : 'DENAGO'}, golf cart sales`}
+        vehicleImage={golfCart.image}
+        ogTitle={`${golfCart.title} - Electric Golf Cart for Sale`}
+        ogDescription={`${golfCart.title} starting at $${golfCart.price.toLocaleString()}. ${golfCart.description} Contact NJ Golf Carts for pricing and availability.`}
+      />
       <Navigation />
       
       {/* Breadcrumb */}

@@ -1,0 +1,6 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="200" height="200" rx="20" fill="#007BFF"/>
+<path d="M40 40H100L130 70L160 40H160V160H100L70 130L40 160V40Z" fill="white"/>
+<path d="M70 70H130V130H70V70Z" fill="#007BFF"/>
+<text x="100" y="180" font-family="Arial, sans-serif" font-size="14" fill="white" text-anchor="middle" font-weight="bold">NJ GOLF CARTS</text>
+</svg>

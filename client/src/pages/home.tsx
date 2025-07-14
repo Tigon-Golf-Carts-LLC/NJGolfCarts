@@ -7,6 +7,7 @@ import { Star, Wrench, Percent, Leaf, Award, Users, MapPin, Phone } from "lucide
 import Navigation from "@/components/navigation";
 import Footer from "@/components/footer";
 import BrandsSection from "@/components/brands-section";
+import SEOHead from "@/components/seo-head";
 import { createSlug } from "@/lib/utils";
 import type { GolfCart } from "@shared/schema";
 
@@ -19,6 +20,7 @@ export default function Home() {
 
   return (
     <div className="min-h-screen">
+      <SEOHead />
       <Navigation />
       
       {/* Hero Section */}
