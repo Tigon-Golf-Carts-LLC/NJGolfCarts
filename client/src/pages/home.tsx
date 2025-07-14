@@ -49,8 +49,8 @@ export default function Home() {
             </div>
             <div className="text-center">
               <img 
-                src="https://images.unsplash.com/photo-1593111774240-d529f12cf4bb?w=600&h=400&fit=crop"
-                alt="NJ Golf Carts"
+                src="/attached_assets/D6-XT6-4wd-color-PORTIMAO-BLUE_1752523769217.png"
+                alt="NJ Golf Carts - Evolution D6 XT6 4WD Golf Cart"
                 className="rounded-lg shadow-2xl mx-auto max-w-full h-auto"
               />
             </div>
