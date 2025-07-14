@@ -51,7 +51,7 @@ export default function Home() {
               <img 
                 src="/D6-XT6-4wd-color-PORTIMAO-BLUE.png"
                 alt="NJ Golf Carts - Evolution D6 XT6 4WD Golf Cart"
-                className="rounded-lg shadow-2xl mx-auto max-w-full h-auto"
+                className="rounded-lg mx-auto max-w-full h-auto"
               />
             </div>
           </div>
