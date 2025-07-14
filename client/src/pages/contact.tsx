@@ -160,7 +160,6 @@ export default function Contact() {
                     <a href="https://www.google.com/maps?cid=11595558320608622005" target="_blank" rel="noopener noreferrer" className="block text-sm text-primary hover:underline">View on Google Maps</a>
                     <a href="https://www.facebook.com/TigonGolfCartsWaretown/" target="_blank" rel="noopener noreferrer" className="block text-sm text-primary hover:underline">Facebook Page</a>
                     <a href="https://tigongolfcarts.com/waretown/" target="_blank" rel="noopener noreferrer" className="block text-sm text-primary hover:underline">Website</a>
-                    <a href="https://g.page/r/CbW1M1DbsuugEBM/review" target="_blank" rel="noopener noreferrer" className="block text-sm text-primary hover:underline">Leave Review</a>
                   </div>
                 </div>
               </Card>
