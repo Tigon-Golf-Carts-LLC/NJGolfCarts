@@ -172,11 +172,11 @@ export default function ContactSection() {
                       <SelectValue placeholder="Select an option" />
                     </SelectTrigger>
                     <SelectContent>
-                      <SelectItem value="new-cart">New Golf Cart</SelectItem>
-                      <SelectItem value="used-cart">Used Golf Cart</SelectItem>
-                      <SelectItem value="custom-build">Custom Build</SelectItem>
-                      <SelectItem value="service-repair">Service/Repair</SelectItem>
-                      <SelectItem value="financing">Financing</SelectItem>
+                      <SelectItem value="denago">DENAGO</SelectItem>
+                      <SelectItem value="evolution">EVOLUTION</SelectItem>
+                      <SelectItem value="swift-ev">SWIFT EV</SelectItem>
+                      <SelectItem value="rentals">RENTALS</SelectItem>
+                      <SelectItem value="service">SERVICE</SelectItem>
                     </SelectContent>
                   </Select>
                 </div>

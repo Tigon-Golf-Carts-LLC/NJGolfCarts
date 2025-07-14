@@ -11,6 +11,9 @@ Preferred communication style: Simple, everyday language.
 ## Recent Changes (January 2025)
 
 ### Latest Updates - January 14, 2025
+- **Updated Contact Form**: Changed interest dropdown options to brand-specific categories
+  - New options: DENAGO, EVOLUTION, SWIFT EV, RENTALS, SERVICE
+  - Replaced generic categories with brand-focused selections for better customer segmentation
 - **Comprehensive XML Sitemap**: Created complete sitemap.xml including all pages, vehicle pages, and business locations
   - Included all 35+ vehicle models with SEO-friendly URLs and image tags
   - Added proper priority levels and change frequencies for optimal SEO
