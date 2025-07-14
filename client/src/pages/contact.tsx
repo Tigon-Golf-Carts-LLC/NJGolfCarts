@@ -78,7 +78,7 @@ export default function Contact() {
             <h2 className="text-3xl font-bold text-neutral-dark text-center mb-8">
               Visit Our Locations
             </h2>
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6">
               
               {/* Ocean View Location */}
               <Card className="p-6">
@@ -99,6 +99,11 @@ export default function Contact() {
                   <div className="flex items-center">
                     <Clock className="h-5 w-5 text-accent mr-3" />
                     <div className="text-gray-600 text-sm">Mon-Fri: 9AM-5PM, Sat: 9AM-5PM, Sun: Closed</div>
+                  </div>
+                  <div className="mt-4 space-y-2">
+                    <a href="https://www.google.com/maps?cid=6446924254429489274" target="_blank" rel="noopener noreferrer" className="block text-sm text-primary hover:underline">View on Google Maps</a>
+                    <a href="https://www.facebook.com/TigonGolfCartsOceanView/" target="_blank" rel="noopener noreferrer" className="block text-sm text-primary hover:underline">Facebook Page</a>
+                    <a href="https://www.youtube.com/@TIGONGolfCartsOceanViewNJ" target="_blank" rel="noopener noreferrer" className="block text-sm text-primary hover:underline">YouTube Channel</a>
                   </div>
                 </div>
               </Card>
@@ -123,6 +128,37 @@ export default function Contact() {
                     <Clock className="h-5 w-5 text-accent mr-3" />
                     <div className="text-gray-600 text-sm">Mon-Fri: 9AM-5PM, Sat: 9AM-5PM, Sun: Closed</div>
                   </div>
+                  <div className="mt-4 space-y-2">
+                    <a href="https://www.google.com/maps?cid=16812778070531162551" target="_blank" rel="noopener noreferrer" className="block text-sm text-primary hover:underline">View on Google Maps</a>
+                    <a href="https://www.facebook.com/TigonGolfCartsBayville/" target="_blank" rel="noopener noreferrer" className="block text-sm text-primary hover:underline">Facebook Page</a>
+                    <a href="https://tigongolfcarts.com/bayville/" target="_blank" rel="noopener noreferrer" className="block text-sm text-primary hover:underline">Website</a>
+                  </div>
+                </div>
+              </Card>
+
+              {/* Waretown Location */}
+              <Card className="p-6">
+                <h3 className="text-xl font-semibold text-neutral-dark mb-4">Waretown</h3>
+                <div className="space-y-3">
+                  <div className="flex items-start">
+                    <MapPin className="h-5 w-5 text-accent mr-3 mt-0.5" />
+                    <div>
+                      <div className="text-gray-600">Waretown, NJ</div>
+                    </div>
+                  </div>
+                  <div className="flex items-center">
+                    <Phone className="h-5 w-5 text-accent mr-3" />
+                    <div>
+                      <a href="tel:1-844-844-6638" className="text-primary font-semibold">1-844-844-6638</a>
+                    </div>
+                  </div>
+                  <div className="flex items-center">
+                    <Clock className="h-5 w-5 text-accent mr-3" />
+                    <div className="text-gray-600 text-sm">Mon-Fri: 9AM-5PM, Sat: 9AM-5PM, Sun: Closed</div>
+                  </div>
+                  <div className="mt-4 space-y-2">
+                    <a href="https://tigongolfcarts.com/waretown/" target="_blank" rel="noopener noreferrer" className="block text-sm text-primary hover:underline">Website</a>
+                  </div>
                 </div>
               </Card>
 
@@ -145,6 +181,39 @@ export default function Contact() {
                   <div className="flex items-center">
                     <Clock className="h-5 w-5 text-accent mr-3" />
                     <div className="text-gray-600 text-sm">Mon-Fri: 9AM-5PM, Sat: 9AM-5PM, Sun: Closed</div>
+                  </div>
+                  <div className="mt-4 space-y-2">
+                    <a href="https://www.google.com/maps?cid=7635149767591436869" target="_blank" rel="noopener noreferrer" className="block text-sm text-primary hover:underline">View on Google Maps</a>
+                    <a href="https://www.facebook.com/TigonGolfCartPleasantville" target="_blank" rel="noopener noreferrer" className="block text-sm text-primary hover:underline">Facebook Page</a>
+                    <a href="https://tigongolfcarts.com/pleasantville/" target="_blank" rel="noopener noreferrer" className="block text-sm text-primary hover:underline">Website</a>
+                  </div>
+                </div>
+              </Card>
+
+              {/* New Jersey Main Location */}
+              <Card className="p-6">
+                <h3 className="text-xl font-semibold text-neutral-dark mb-4">New Jersey</h3>
+                <div className="space-y-3">
+                  <div className="flex items-start">
+                    <MapPin className="h-5 w-5 text-accent mr-3 mt-0.5" />
+                    <div>
+                      <div className="text-gray-600">New Jersey</div>
+                    </div>
+                  </div>
+                  <div className="flex items-center">
+                    <Phone className="h-5 w-5 text-accent mr-3" />
+                    <div>
+                      <a href="tel:1-844-844-6638" className="text-primary font-semibold">1-844-844-6638</a>
+                    </div>
+                  </div>
+                  <div className="flex items-center">
+                    <Clock className="h-5 w-5 text-accent mr-3" />
+                    <div className="text-gray-600 text-sm">Mon-Fri: 9AM-5PM, Sat: 9AM-5PM, Sun: Closed</div>
+                  </div>
+                  <div className="mt-4 space-y-2">
+                    <a href="https://www.google.com/maps?cid=15178469885958324473" target="_blank" rel="noopener noreferrer" className="block text-sm text-primary hover:underline">View on Google Maps</a>
+                    <a href="https://www.youtube.com/@TIGONGolfCartsNewJersey" target="_blank" rel="noopener noreferrer" className="block text-sm text-primary hover:underline">YouTube Channel</a>
+                    <a href="https://tigongolfcarts.com/new-jersey/" target="_blank" rel="noopener noreferrer" className="block text-sm text-primary hover:underline">Website</a>
                   </div>
                 </div>
               </Card>

@@ -248,16 +248,21 @@ export default function Home() {
             </p>
           </div>
           
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-8">
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6 mb-8">
             {/* Ocean View Location */}
             <Card className="text-center">
               <CardContent className="p-6">
                 <MapPin className="w-12 h-12 text-primary mx-auto mb-4" />
                 <h3 className="text-xl font-semibold mb-2">Ocean View</h3>
                 <p className="text-gray-600 mb-2">101 NJ-50, Ocean View, NJ 08230</p>
-                <a href="tel:609-840-0404" className="text-primary font-semibold">
+                <a href="tel:609-840-0404" className="text-primary font-semibold block mb-4">
                   609-840-0404
                 </a>
+                <div className="space-y-1">
+                  <a href="https://www.google.com/maps?cid=6446924254429489274" target="_blank" rel="noopener noreferrer" className="block text-sm text-primary hover:underline">Google Maps</a>
+                  <a href="https://www.facebook.com/TigonGolfCartsOceanView/" target="_blank" rel="noopener noreferrer" className="block text-sm text-primary hover:underline">Facebook</a>
+                  <a href="https://www.youtube.com/@TIGONGolfCartsOceanViewNJ" target="_blank" rel="noopener noreferrer" className="block text-sm text-primary hover:underline">YouTube</a>
+                </div>
               </CardContent>
             </Card>
             
@@ -267,9 +272,29 @@ export default function Home() {
                 <MapPin className="w-12 h-12 text-primary mx-auto mb-4" />
                 <h3 className="text-xl font-semibold mb-2">Bayville</h3>
                 <p className="text-gray-600 mb-2">155 Atlantic City Blvd, Bayville, NJ 08721</p>
-                <a href="tel:732-908-7166" className="text-primary font-semibold">
+                <a href="tel:732-908-7166" className="text-primary font-semibold block mb-4">
                   (732) 908-7166
                 </a>
+                <div className="space-y-1">
+                  <a href="https://www.google.com/maps?cid=16812778070531162551" target="_blank" rel="noopener noreferrer" className="block text-sm text-primary hover:underline">Google Maps</a>
+                  <a href="https://www.facebook.com/TigonGolfCartsBayville/" target="_blank" rel="noopener noreferrer" className="block text-sm text-primary hover:underline">Facebook</a>
+                  <a href="https://tigongolfcarts.com/bayville/" target="_blank" rel="noopener noreferrer" className="block text-sm text-primary hover:underline">Website</a>
+                </div>
+              </CardContent>
+            </Card>
+            
+            {/* Waretown Location */}
+            <Card className="text-center">
+              <CardContent className="p-6">
+                <MapPin className="w-12 h-12 text-primary mx-auto mb-4" />
+                <h3 className="text-xl font-semibold mb-2">Waretown</h3>
+                <p className="text-gray-600 mb-2">Waretown, NJ</p>
+                <a href="tel:1-844-844-6638" className="text-primary font-semibold block mb-4">
+                  1-844-844-6638
+                </a>
+                <div className="space-y-1">
+                  <a href="https://tigongolfcarts.com/waretown/" target="_blank" rel="noopener noreferrer" className="block text-sm text-primary hover:underline">Website</a>
+                </div>
               </CardContent>
             </Card>
             
@@ -279,9 +304,31 @@ export default function Home() {
                 <MapPin className="w-12 h-12 text-primary mx-auto mb-4" />
                 <h3 className="text-xl font-semibold mb-2">Pleasantville</h3>
                 <p className="text-gray-600 mb-2">7000 Black Horse Pike, Pleasantville, NJ 08232</p>
-                <a href="tel:640-444-3094" className="text-primary font-semibold">
+                <a href="tel:640-444-3094" className="text-primary font-semibold block mb-4">
                   640-444-3094
                 </a>
+                <div className="space-y-1">
+                  <a href="https://www.google.com/maps?cid=7635149767591436869" target="_blank" rel="noopener noreferrer" className="block text-sm text-primary hover:underline">Google Maps</a>
+                  <a href="https://www.facebook.com/TigonGolfCartPleasantville" target="_blank" rel="noopener noreferrer" className="block text-sm text-primary hover:underline">Facebook</a>
+                  <a href="https://tigongolfcarts.com/pleasantville/" target="_blank" rel="noopener noreferrer" className="block text-sm text-primary hover:underline">Website</a>
+                </div>
+              </CardContent>
+            </Card>
+            
+            {/* New Jersey Main Location */}
+            <Card className="text-center">
+              <CardContent className="p-6">
+                <MapPin className="w-12 h-12 text-primary mx-auto mb-4" />
+                <h3 className="text-xl font-semibold mb-2">New Jersey</h3>
+                <p className="text-gray-600 mb-2">New Jersey</p>
+                <a href="tel:1-844-844-6638" className="text-primary font-semibold block mb-4">
+                  1-844-844-6638
+                </a>
+                <div className="space-y-1">
+                  <a href="https://www.google.com/maps?cid=15178469885958324473" target="_blank" rel="noopener noreferrer" className="block text-sm text-primary hover:underline">Google Maps</a>
+                  <a href="https://www.youtube.com/@TIGONGolfCartsNewJersey" target="_blank" rel="noopener noreferrer" className="block text-sm text-primary hover:underline">YouTube</a>
+                  <a href="https://tigongolfcarts.com/new-jersey/" target="_blank" rel="noopener noreferrer" className="block text-sm text-primary hover:underline">Website</a>
+                </div>
               </CardContent>
             </Card>
           </div>
