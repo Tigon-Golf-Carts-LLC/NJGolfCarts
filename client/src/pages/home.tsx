@@ -30,7 +30,7 @@ export default function Home() {
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
               <h1 className="text-4xl md:text-5xl font-bold mb-6">
-                New Jersey's Premier Golf Cart Dealership
+                New Jersey's Premier Golf Cart Dealerships
               </h1>
               <p className="text-xl mb-8 text-blue-100">
                 Discover our extensive selection of new electric golf carts from Evolution and Denago 
