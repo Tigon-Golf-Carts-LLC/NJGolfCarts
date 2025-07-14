@@ -278,7 +278,7 @@ export default function Rentals() {
               onClick={() => window.open("tel:1-844-844-6638")}
             >
               <Phone className="w-4 h-4 mr-2" />
-              Call 1-844-844-6638 for Expert Advice
+              Book Your Rental Today!
             </Button>
           </div>
         </div>
