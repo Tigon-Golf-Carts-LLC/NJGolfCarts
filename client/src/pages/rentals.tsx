@@ -153,13 +153,14 @@ export default function Rentals() {
       />
       <Navigation />
       
-      <div className="bg-gradient-to-r from-primary to-primary-dark text-white py-16">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="relative bg-gradient-to-br from-primary via-secondary to-blue-400 text-white">
+        <div className="absolute inset-0 bg-black bg-opacity-20"></div>
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
           <div className="text-center">
-            <h1 className="text-4xl md:text-5xl font-bold mb-4">
+            <h1 className="text-4xl md:text-5xl font-bold mb-6">
               Golf Cart Rentals
             </h1>
-            <p className="text-xl md:text-2xl text-primary-light mb-8">
+            <p className="text-xl mb-8 text-blue-100">
               Flexible rental plans for every occasion in New Jersey
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -173,8 +174,7 @@ export default function Rentals() {
               </Button>
               <Button 
                 size="lg" 
-                variant="outline" 
-                className="border-white text-white hover:bg-white hover:text-primary"
+                className="bg-blue-600 hover:bg-blue-700 text-white"
                 onClick={() => document.getElementById('rental-plans')?.scrollIntoView({ behavior: 'smooth' })}
               >
                 <Calendar className="w-4 h-4 mr-2" />
@@ -183,7 +183,7 @@ export default function Rentals() {
             </div>
           </div>
         </div>
-      </div>
+      </section>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         {/* Features Section */}
