@@ -14,6 +14,7 @@ export default function Navigation() {
   const navItems = [
     { href: "/", label: "Home" },
     { href: "/inventory", label: "Inventory" },
+    { href: "/rentals", label: "Rentals" },
     { href: "/services", label: "Services" },
     { href: "/about", label: "About" },
     { href: "/contact", label: "Contact" },

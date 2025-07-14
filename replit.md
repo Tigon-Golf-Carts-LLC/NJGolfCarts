@@ -11,6 +11,13 @@ Preferred communication style: Simple, everyday language.
 ## Recent Changes (January 2025)
 
 ### Latest Updates - January 14, 2025
+- **Golf Cart Rentals Page**: Added comprehensive rentals page with flexible pricing plans
+  - Three cart types: 4-seater, 6-seater, and utility golf carts
+  - Four rental periods: Daily, 3-day, weekly, and monthly with progressive savings
+  - Authentic pricing structure with delivery fees and renewal terms
+  - Phone CTA buttons throughout page linking to 1-844-844-6638 for bookings
+  - Added to navigation menu and footer for easy access
+  - SEO optimized with proper meta tags and descriptions
 - **Updated Contact Information**: Changed all phone numbers site-wide to 1-844-844-6638
   - Updated navigation header, footer, contact page, vehicle detail pages, hero section, and announcement banner
   - Changed business hours to Mon-Fri 9AM-5PM, Sat 9AM-5PM, Sun Closed across all pages
