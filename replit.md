@@ -11,6 +11,10 @@ Preferred communication style: Simple, everyday language.
 ## Recent Changes (January 2025)
 
 ### Latest Updates - January 14, 2025
+- **Dealership Source Links**: Added "View Dealership Source" CTA button to all vehicle pages
+  - Links to authentic tigongolfcarts.com product pages for each vehicle
+  - Comprehensive mapping of all 36 Evolution and Denago models to their source URLs
+  - Opens in new tab for seamless user experience
 - **SEO-Friendly URLs**: Changed vehicle page URLs from numeric IDs to vehicle names
   - Example: `/vehicle/1` → `/vehicle/evolution-d5-maverick-4-plus`
   - Added slug generation utility function for URL-friendly names

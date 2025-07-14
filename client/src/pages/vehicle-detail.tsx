@@ -4,9 +4,10 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Separator } from "@/components/ui/separator";
-import { Star, Wrench, Percent, Leaf, Phone, ArrowLeft, Zap, Shield, Gauge, Users } from "lucide-react";
+import { Star, Wrench, Percent, Leaf, Phone, ArrowLeft, Zap, Shield, Gauge, Users, ExternalLink } from "lucide-react";
 import Navigation from "@/components/navigation";
 import Footer from "@/components/footer";
+import { getDealershipSourceUrl } from "@/lib/utils";
 import type { GolfCart } from "@shared/schema";
 
 export default function VehicleDetail() {
@@ -262,6 +263,14 @@ export default function VehicleDetail() {
                     Call Now
                   </a>
                 </Button>
+                {getDealershipSourceUrl(golfCart.title) && (
+                  <Button asChild size="lg" variant="secondary" className="w-full">
+                    <a href={getDealershipSourceUrl(golfCart.title)!} target="_blank" rel="noopener noreferrer">
+                      <ExternalLink className="w-4 h-4 mr-2" />
+                      View Dealership Source
+                    </a>
+                  </Button>
+                )}
               </div>
             </div>
           </div>
