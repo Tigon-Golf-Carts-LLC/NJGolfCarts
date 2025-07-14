@@ -31,10 +31,6 @@ export default function Inventory() {
     switch (category) {
       case "new":
         return "secondary";
-      case "custom":
-        return "default";
-      case "used":
-        return "outline";
       default:
         return "outline";
     }
@@ -44,10 +40,6 @@ export default function Inventory() {
     switch (category) {
       case "new":
         return "NEW";
-      case "custom":
-        return "CUSTOM";
-      case "used":
-        return "USED";
       default:
         return category.toUpperCase();
     }
@@ -63,7 +55,7 @@ export default function Inventory() {
               Golf Cart Inventory
             </h1>
             <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-              Browse our complete selection of new, used, and custom golf carts
+              Browse our complete selection of new golf carts from Evolution and Denago
             </p>
           </div>
 
@@ -75,8 +67,6 @@ export default function Inventory() {
               <SelectContent>
                 <SelectItem value="all">All Categories</SelectItem>
                 <SelectItem value="new">New Golf Carts</SelectItem>
-                <SelectItem value="used">Used Golf Carts</SelectItem>
-                <SelectItem value="custom">Custom Golf Carts</SelectItem>
               </SelectContent>
             </Select>
           </div>

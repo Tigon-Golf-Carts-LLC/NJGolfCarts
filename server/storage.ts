@@ -231,7 +231,7 @@ export class MemStorage implements IStorage {
         title: "Evolution Classic 4 Pro",
         description: "Professional-grade golf cart with enhanced features and reliability for commercial use.",
         price: 11995,
-        imageUrl: "/EVOLUTIONCLASSIC4PRO_1751893115779.jpg",
+        imageUrl: "/EVOLUTIONCLASSIC4PRO_1751893115780.jpg",
         category: "new",
         featured: false,
         available: true,
@@ -347,53 +347,7 @@ export class MemStorage implements IStorage {
         featured: false,
         available: true,
       },
-      // Used Models
-      {
-        title: "2022 Club Car Precedent",
-        description: "Excellent condition pre-owned golf cart with new batteries and recent maintenance service.",
-        price: 7499,
-        imageUrl: "https://images.unsplash.com/photo-1566133008048-9a1dd4c9a6b9?w=800&h=600&fit=crop",
-        category: "used",
-        featured: false,
-        available: true,
-      },
-      {
-        title: "2021 EZ-GO RXV (Used)",
-        description: "Well-maintained used golf cart with low hours and excellent battery life.",
-        price: 6999,
-        imageUrl: "https://images.unsplash.com/photo-1566133008048-9a1dd4c9a6b9?w=800&h=600&fit=crop",
-        category: "used",
-        featured: false,
-        available: true,
-      },
-      {
-        title: "2020 Club Car Precedent (Used)",
-        description: "Quality pre-owned golf cart with recent service and good battery condition.",
-        price: 5999,
-        imageUrl: "https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=800&h=600&fit=crop",
-        category: "used",
-        featured: false,
-        available: true,
-      },
-      // Custom Models
-      {
-        title: "Custom Lifted Street Legal LSV",
-        description: "Fully customized lifted golf cart with street legal equipment, custom paint, and premium sound system.",
-        price: 18500,
-        imageUrl: "https://images.unsplash.com/photo-1586618842057-b2f86c2e2241?w=800&h=600&fit=crop",
-        category: "custom",
-        featured: false,
-        available: true,
-      },
-      {
-        title: "Custom Hunting Cart",
-        description: "Rugged custom golf cart designed for hunting and outdoor activities with camouflage paint.",
-        price: 15999,
-        imageUrl: "https://images.unsplash.com/photo-1586618842057-b2f86c2e2241?w=800&h=600&fit=crop",
-        category: "custom",
-        featured: false,
-        available: true,
-      },
+
     ];
 
     sampleCarts.forEach(cart => {

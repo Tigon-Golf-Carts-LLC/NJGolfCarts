@@ -30,8 +30,8 @@ export default function Home() {
                 New Jersey's Premier Golf Cart Dealership
               </h1>
               <p className="text-xl mb-8 text-blue-100">
-                Discover our extensive selection of new and used golf carts, custom builds, 
-                and professional services. Serving Newark, Jersey City, Trenton, and all of New Jersey.
+                Discover our extensive selection of new electric golf carts from Evolution and Denago 
+                with professional services. Serving Newark, Jersey City, Trenton, and all of New Jersey.
               </p>
               <div className="space-y-4">
                 <div className="flex flex-col sm:flex-row gap-4">

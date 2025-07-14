@@ -10,6 +10,13 @@ Preferred communication style: Simple, everyday language.
 
 ## Recent Changes (January 2025)
 
+### Latest Updates - January 14, 2025
+- **Inventory Cleanup**: Removed all used and custom vehicle categories per user request
+- **Evolution Classic 4 Pro Image Fix**: Corrected image path issue for proper display
+- **Category Filtering**: Updated inventory page to only show "New Golf Carts" category
+- **Content Updates**: Removed references to used and custom vehicles from homepage and inventory descriptions
+- **Focused Inventory**: Now exclusively showcases new electric golf carts from Evolution and Denago brands
+
 ### Complete Website Redesign Based on Delaware Golf Carts Template
 - **Homepage Structure**: Completely redesigned homepage to match Delaware Golf Carts layout with hero section, features, brands, inventory, about, and contact sections
 - **Professional Navigation**: Updated navigation header with company logo, tagline, and prominent phone number matching the original template
@@ -18,9 +25,9 @@ Preferred communication style: Simple, everyday language.
 - **Feature Cards**: Added four key feature cards highlighting Premium Quality, Expert Service, 0% Financing, and Eco-Friendly benefits
 
 ### Enhanced Inventory System
-- **Realistic Golf Cart Data**: Added 12 detailed golf cart listings with authentic model names, specifications, and pricing
+- **Authentic Golf Cart Data**: Added 35+ detailed golf cart listings with authentic model names, specifications, and pricing from Evolution and Denago
 - **Featured Inventory Display**: Created professional inventory cards with pricing, descriptions, and category badges
-- **Category Distribution**: Featured inventory includes 6 new carts, 3 used carts, and 3 custom builds
+- **New Carts Only**: Removed all used and custom categories, focusing exclusively on new electric golf carts
 - **Professional Descriptions**: Each cart includes detailed specifications, features, and competitive pricing
 
 ### SEO Optimization
