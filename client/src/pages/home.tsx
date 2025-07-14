@@ -288,12 +288,15 @@ export default function Home() {
               <CardContent className="p-6">
                 <MapPin className="w-12 h-12 text-primary mx-auto mb-4" />
                 <h3 className="text-xl font-semibold mb-2">Waretown</h3>
-                <p className="text-gray-600 mb-2">Waretown, NJ</p>
-                <a href="tel:1-844-844-6638" className="text-primary font-semibold block mb-4">
-                  1-844-844-6638
+                <p className="text-gray-600 mb-2">526 US-9, Waretown, NJ 08758</p>
+                <a href="tel:732-998-8146" className="text-primary font-semibold block mb-4">
+                  (732) 998-8146
                 </a>
                 <div className="space-y-1">
+                  <a href="https://www.google.com/maps?cid=11595558320608622005" target="_blank" rel="noopener noreferrer" className="block text-sm text-primary hover:underline">Google Maps</a>
+                  <a href="https://www.facebook.com/TigonGolfCartsWaretown/" target="_blank" rel="noopener noreferrer" className="block text-sm text-primary hover:underline">Facebook</a>
                   <a href="https://tigongolfcarts.com/waretown/" target="_blank" rel="noopener noreferrer" className="block text-sm text-primary hover:underline">Website</a>
+                  <a href="https://g.page/r/CbW1M1DbsuugEBM/review" target="_blank" rel="noopener noreferrer" className="block text-sm text-primary hover:underline">Leave Review</a>
                 </div>
               </CardContent>
             </Card>

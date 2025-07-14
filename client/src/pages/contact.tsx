@@ -143,13 +143,13 @@ export default function Contact() {
                   <div className="flex items-start">
                     <MapPin className="h-5 w-5 text-accent mr-3 mt-0.5" />
                     <div>
-                      <div className="text-gray-600">Waretown, NJ</div>
+                      <div className="text-gray-600">526 US-9, Waretown, NJ 08758</div>
                     </div>
                   </div>
                   <div className="flex items-center">
                     <Phone className="h-5 w-5 text-accent mr-3" />
                     <div>
-                      <a href="tel:1-844-844-6638" className="text-primary font-semibold">1-844-844-6638</a>
+                      <a href="tel:732-998-8146" className="text-primary font-semibold">(732) 998-8146</a>
                     </div>
                   </div>
                   <div className="flex items-center">
@@ -157,7 +157,10 @@ export default function Contact() {
                     <div className="text-gray-600 text-sm">Mon-Fri: 9AM-5PM, Sat: 9AM-5PM, Sun: Closed</div>
                   </div>
                   <div className="mt-4 space-y-2">
+                    <a href="https://www.google.com/maps?cid=11595558320608622005" target="_blank" rel="noopener noreferrer" className="block text-sm text-primary hover:underline">View on Google Maps</a>
+                    <a href="https://www.facebook.com/TigonGolfCartsWaretown/" target="_blank" rel="noopener noreferrer" className="block text-sm text-primary hover:underline">Facebook Page</a>
                     <a href="https://tigongolfcarts.com/waretown/" target="_blank" rel="noopener noreferrer" className="block text-sm text-primary hover:underline">Website</a>
+                    <a href="https://g.page/r/CbW1M1DbsuugEBM/review" target="_blank" rel="noopener noreferrer" className="block text-sm text-primary hover:underline">Leave Review</a>
                   </div>
                 </div>
               </Card>
