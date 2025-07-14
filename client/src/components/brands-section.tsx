@@ -9,11 +9,11 @@ export default function BrandsSection() {
       description: "Reliable and efficient golf cart solutions"
     },
     {
-      name: "Yamaha",
+      name: "Denago",
       description: "High-quality performance golf carts"
     },
     {
-      name: "Garia",
+      name: "Evolution",
       description: "Luxury golf carts with premium features"
     },
     {
@@ -21,7 +21,7 @@ export default function BrandsSection() {
       description: "Street-legal LSV and golf cart options"
     },
     {
-      name: "StarEV",
+      name: "Swift EV",
       description: "Electric vehicle innovation"
     }
   ];
