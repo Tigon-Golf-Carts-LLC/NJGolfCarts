@@ -49,10 +49,6 @@ export default function Footer() {
           <div>
             <h4 className="font-semibold mb-4">Contact Info</h4>
             <div className="space-y-2 text-gray-400">
-              <div>
-                123 Golf Cart Lane<br />
-                Newark, NJ 07102
-              </div>
               <div>Phone: 1-844-844-6638</div>
               <div>Email: info@njgolfcarts.com</div>
               <div>
@@ -66,7 +62,7 @@ export default function Footer() {
         </div>
 
         <div className="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
-          <p>&copy; 2024 NJ Golf Carts. All rights reserved. | <a href="#" className="hover:text-white">Privacy Policy</a> | <a href="#" className="hover:text-white">Terms of Service</a></p>
+          <p>&copy; 2025 NJ Golf Carts. All rights reserved. | <Link href="/privacy-policy" className="hover:text-white">Privacy Policy</Link> | <Link href="/terms-of-service" className="hover:text-white">Terms of Service</Link></p>
           <p className="mt-2">Serving all of New Jersey including Newark, Jersey City, Paterson, Elizabeth, Edison, and surrounding areas.</p>
         </div>
       </div>

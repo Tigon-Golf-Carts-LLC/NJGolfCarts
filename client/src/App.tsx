@@ -11,6 +11,8 @@ import Financing from "@/pages/financing";
 import About from "@/pages/about";
 import Contact from "@/pages/contact";
 import VehicleDetail from "@/pages/vehicle-detail";
+import PrivacyPolicy from "@/pages/privacy-policy";
+import TermsOfService from "@/pages/terms-of-service";
 import NotFound from "@/pages/not-found";
 
 function Router() {
@@ -24,6 +26,8 @@ function Router() {
       <Route path="/about" component={About} />
       <Route path="/contact" component={Contact} />
       <Route path="/vehicle/:slug" component={VehicleDetail} />
+      <Route path="/privacy-policy" component={PrivacyPolicy} />
+      <Route path="/terms-of-service" component={TermsOfService} />
       <Route component={NotFound} />
     </Switch>
   );
