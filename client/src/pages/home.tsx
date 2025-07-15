@@ -261,7 +261,7 @@ export default function Home() {
                 <div className="space-y-1">
                   <a href="https://www.google.com/maps?cid=6446924254429489274" target="_blank" rel="noopener noreferrer" className="block text-sm text-primary hover:underline">Google Maps</a>
                   <a href="https://www.facebook.com/TigonGolfCartsOceanView/" target="_blank" rel="noopener noreferrer" className="block text-sm text-primary hover:underline">Facebook</a>
-                  <a href="https://www.youtube.com/@TIGONGolfCartsOceanViewNJ" target="_blank" rel="noopener noreferrer" className="block text-sm text-primary hover:underline">YouTube</a>
+                  <a href="https://tigongolfcarts.com/ocean-view/" target="_blank" rel="noopener noreferrer" className="block text-sm text-primary hover:underline">Website</a>
                 </div>
               </CardContent>
             </Card>

@@ -103,7 +103,7 @@ export default function Contact() {
                   <div className="mt-4 space-y-2">
                     <a href="https://www.google.com/maps?cid=6446924254429489274" target="_blank" rel="noopener noreferrer" className="block text-sm text-primary hover:underline">View on Google Maps</a>
                     <a href="https://www.facebook.com/TigonGolfCartsOceanView/" target="_blank" rel="noopener noreferrer" className="block text-sm text-primary hover:underline">Facebook Page</a>
-                    <a href="https://www.youtube.com/@TIGONGolfCartsOceanViewNJ" target="_blank" rel="noopener noreferrer" className="block text-sm text-primary hover:underline">YouTube Channel</a>
+                    <a href="https://tigongolfcarts.com/ocean-view/" target="_blank" rel="noopener noreferrer" className="block text-sm text-primary hover:underline">Website</a>
                   </div>
                 </div>
               </Card>
