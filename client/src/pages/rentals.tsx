@@ -137,7 +137,7 @@ export default function Rentals() {
   };
 
   const features = [
-    "Free delivery within 10 miles",
+    "Street legal with seat belts",
     "Fully charged and ready to go",
     "24/7 customer support",
     "Flexible pickup and return",
@@ -149,7 +149,7 @@ export default function Rentals() {
     <div className="min-h-screen bg-gray-50">
       <SEOHead
         title="Golf Cart Rentals - Daily, Weekly & Monthly | NJ Golf Carts"
-        description="Rent golf carts in New Jersey with flexible daily, weekly, and monthly plans. 4-seater, 6-seater, and utility carts available. Free delivery within 10 miles."
+        description="Rent golf carts in New Jersey with flexible daily, weekly, and monthly plans. 4-seater, 6-seater, and utility carts available. Street legal with seat belts included."
       />
       <Navigation />
       
