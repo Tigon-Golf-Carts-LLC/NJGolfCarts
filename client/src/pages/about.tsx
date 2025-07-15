@@ -59,8 +59,8 @@ export default function About() {
           <div className="grid lg:grid-cols-2 gap-12 items-center mb-16">
             <div>
               <img
-                src="https://images.unsplash.com/photo-1556740758-90de374c12ad?w=800&h=600&fit=crop"
-                alt="NJ Golf Carts Showroom"
+                src="/nj-golf-carts-showroom.jpg"
+                alt="NJ Golf Carts Showroom - Professional staff member at dealership with golf carts"
                 className="rounded-lg shadow-lg"
               />
             </div>
