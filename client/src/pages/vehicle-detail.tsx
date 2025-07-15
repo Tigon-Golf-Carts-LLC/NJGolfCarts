@@ -214,10 +214,8 @@ export default function VehicleDetail() {
               <img
                 src={golfCart.imageUrl}
                 alt={golfCart.title}
-                className="w-full h-96 object-cover rounded-lg shadow-lg"
+                className="w-full aspect-square object-cover rounded-lg shadow-lg"
               />
-              
-
             </div>
             
             <div className="space-y-6">
