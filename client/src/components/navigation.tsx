@@ -31,7 +31,10 @@ export default function Navigation() {
               className="h-12 w-auto"
             />
             <div>
-              <h1 className="text-xl font-bold text-primary">New Jersey Golf Cart Dealerships</h1>
+              <h1 className="text-xl font-bold text-primary leading-tight">
+                NEW JERSEY<br />
+                GOLF CART DEALERSHIPS
+              </h1>
             </div>
           </Link>
           
