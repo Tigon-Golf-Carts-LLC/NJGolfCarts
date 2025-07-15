@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import { Link } from "wouter";
 import Navigation from "@/components/navigation";
 import Footer from "@/components/footer";
 import SEOHead from "@/components/seo-head";
@@ -79,10 +80,12 @@ export default function About() {
                 and a complete selection of parts and accessories. Our factory-trained technicians ensure that
                 every cart we sell meets the highest standards of quality and reliability.
               </p>
-              <Button size="lg" className="bg-primary hover:bg-primary/90">
-                Visit Our Showrooms
-                <ArrowRight className="ml-2 h-5 w-5" />
-              </Button>
+              <Link href="/contact">
+                <Button size="lg" className="bg-primary hover:bg-primary/90">
+                  Visit Our Showrooms
+                  <ArrowRight className="ml-2 h-5 w-5" />
+                </Button>
+              </Link>
             </div>
           </div>
 
