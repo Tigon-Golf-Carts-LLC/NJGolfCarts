@@ -39,10 +39,10 @@ export default function Footer() {
             <h4 className="font-semibold mb-4">Services</h4>
             <ul className="space-y-2">
               <li><Link href="/inventory" className="text-gray-400 hover:text-white">New Golf Carts</Link></li>
-              <li><Link href="/inventory" className="text-gray-400 hover:text-white">Used Golf Carts</Link></li>
-              <li><Link href="/services" className="text-gray-400 hover:text-white">Custom Builds</Link></li>
+              <li><Link href="/rentals" className="text-gray-400 hover:text-white">Golf Cart Rentals</Link></li>
               <li><Link href="/services" className="text-gray-400 hover:text-white">Service & Repair</Link></li>
               <li><Link href="/services" className="text-gray-400 hover:text-white">Parts & Accessories</Link></li>
+              <li><Link href="/financing" className="text-gray-400 hover:text-white">Financing Options</Link></li>
             </ul>
           </div>
 
@@ -61,10 +61,38 @@ export default function Footer() {
           </div>
         </div>
 
+        {/* County Links Section */}
+        <div className="border-t border-gray-700 mt-8 pt-8">
+          <h4 className="font-semibold mb-4 text-center">Golf Carts by County</h4>
+          <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-7 gap-2 text-sm">
+            <Link href="/atlantic-county-golf-carts" className="text-gray-400 hover:text-white text-center">Atlantic County</Link>
+            <Link href="/bergen-county-golf-carts" className="text-gray-400 hover:text-white text-center">Bergen County</Link>
+            <Link href="/burlington-county-golf-carts" className="text-gray-400 hover:text-white text-center">Burlington County</Link>
+            <Link href="/camden-county-golf-carts" className="text-gray-400 hover:text-white text-center">Camden County</Link>
+            <Link href="/cape-may-county-golf-carts" className="text-gray-400 hover:text-white text-center">Cape May County</Link>
+            <Link href="/cumberland-county-golf-carts" className="text-gray-400 hover:text-white text-center">Cumberland County</Link>
+            <Link href="/essex-county-golf-carts" className="text-gray-400 hover:text-white text-center">Essex County</Link>
+            <Link href="/gloucester-county-golf-carts" className="text-gray-400 hover:text-white text-center">Gloucester County</Link>
+            <Link href="/hudson-county-golf-carts" className="text-gray-400 hover:text-white text-center">Hudson County</Link>
+            <Link href="/hunterdon-county-golf-carts" className="text-gray-400 hover:text-white text-center">Hunterdon County</Link>
+            <Link href="/mercer-county-golf-carts" className="text-gray-400 hover:text-white text-center">Mercer County</Link>
+            <Link href="/middlesex-county-golf-carts" className="text-gray-400 hover:text-white text-center">Middlesex County</Link>
+            <Link href="/monmouth-county-golf-carts" className="text-gray-400 hover:text-white text-center">Monmouth County</Link>
+            <Link href="/morris-county-golf-carts" className="text-gray-400 hover:text-white text-center">Morris County</Link>
+            <Link href="/ocean-county-golf-carts" className="text-gray-400 hover:text-white text-center">Ocean County</Link>
+            <Link href="/passaic-county-golf-carts" className="text-gray-400 hover:text-white text-center">Passaic County</Link>
+            <Link href="/salem-county-golf-carts" className="text-gray-400 hover:text-white text-center">Salem County</Link>
+            <Link href="/somerset-county-golf-carts" className="text-gray-400 hover:text-white text-center">Somerset County</Link>
+            <Link href="/sussex-county-golf-carts" className="text-gray-400 hover:text-white text-center">Sussex County</Link>
+            <Link href="/union-county-golf-carts" className="text-gray-400 hover:text-white text-center">Union County</Link>
+            <Link href="/warren-county-golf-carts" className="text-gray-400 hover:text-white text-center">Warren County</Link>
+          </div>
+        </div>
+
         <div className="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
           <p>&copy; 2025 NJ Golf Carts. All rights reserved. | <Link href="/privacy-policy" className="hover:text-white">Privacy Policy</Link> | <Link href="/terms-of-service" className="hover:text-white">Terms of Service</Link></p>
           <p className="mt-2">
-            <a href="https://tigongolfcarts.com/new-jersey/" target="_blank" rel="dofollow" className="hover:text-white">New Jersey Golf Carts</a> Serving all of New Jersey including Atlantic County, Bergen County, Burlington County, Camden County, Cape May County, Cumberland County, Essex County, Gloucester County, Hudson County, Hunterdon County, Mercer County, Middlesex County, Monmouth County, Morris County, Ocean County, Passaic County, Salem County, Somerset County, Sussex County, Union County, Warren County.
+            <a href="https://tigongolfcarts.com/new-jersey/" target="_blank" rel="dofollow" className="hover:text-white">New Jersey Golf Carts</a> - Serving all 21 counties in New Jersey with premium golf carts and exceptional service.
           </p>
         </div>
       </div>

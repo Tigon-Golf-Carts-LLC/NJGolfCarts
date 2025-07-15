@@ -10,7 +10,25 @@ Preferred communication style: Simple, everyday language.
 
 ## Recent Changes (January 2025)
 
-### Latest Updates - January 14, 2025
+### Latest Updates - January 15, 2025
+- **County-Specific SEO Pages**: Created comprehensive county pages for all 21 New Jersey counties
+  - Individual landing pages for each county with SEO-optimized titles and URLs
+  - County-specific content targeting "[County Name] Golf Carts" search intent
+  - Duplicate homepage structure with county-specific messaging and branding
+  - Pages include: Atlantic, Bergen, Burlington, Camden, Cape May, Cumberland, Essex, Gloucester, Hudson, Hunterdon, Mercer, Middlesex, Monmouth, Morris, Ocean, Passaic, Salem, Somerset, Sussex, Union, Warren counties
+  - All pages feature full inventory integration, contact forms, and service information
+  - County pages are NOT included in main navigation menu but are accessible via footer links
+- **Enhanced Footer Navigation**: Added comprehensive county links section
+  - Organized 21 county links in responsive grid layout
+  - Added to footer across all pages including vehicle detail pages
+  - County links positioned prominently for SEO and user navigation
+  - Updated footer description to reflect statewide service coverage
+- **Vehicle Passenger Count Fixes**: Corrected passenger specifications across all vehicle types
+  - Fixed Denago EV City and EV Nomad models to show 6 passengers (was 2-4)
+  - Ensured all Evolution, Denago, and other models display accurate passenger counts
+  - Comprehensive testing confirmed all vehicle specifications are now correct
+
+### Previous Updates - January 14, 2025
 - **Email Notifications**: Implemented contact form email system sending to support@tigongolfcarts.com
   - Added nodemailer integration with console logging for development
   - Production-ready with multiple SMTP provider options (Gmail, professional services)
