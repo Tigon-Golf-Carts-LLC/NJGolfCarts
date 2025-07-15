@@ -73,7 +73,7 @@ export default function OceanCountyGolfCarts() {
               <Button size="lg" asChild className="bg-green-600 hover:bg-green-700 text-white">
                 <Link href="/inventory">Shop Golf Carts</Link>
               </Button>
-              <Button size="lg" variant="outline" asChild className="border-white text-white hover:bg-white hover:text-blue-900">
+              <Button size="lg" variant="outline" asChild className="bg-white text-blue-900 hover:bg-blue-100 border-2 border-white">
                 <Link href="/contact">Get Quote</Link>
               </Button>
             </div>
@@ -219,7 +219,7 @@ export default function OceanCountyGolfCarts() {
             <Button size="lg" asChild className="bg-green-600 hover:bg-green-700">
               <Link href="/contact">Get Started</Link>
             </Button>
-            <Button size="lg" variant="outline" asChild className="border-white text-white hover:bg-white hover:text-blue-900">
+            <Button size="lg" variant="outline" asChild className="bg-white text-blue-900 hover:bg-blue-100 border-2 border-white">
               <a href="tel:1-844-844-6638">
                 <Phone className="mr-2 h-5 w-5" />
                 Call 1-844-844-6638
