@@ -123,6 +123,14 @@ export default function VehicleDetail() {
           batteryType: "Lead Acid"
         };
       } else {
+        // Handle other Evolution vehicles (Carrier, Forester, Turfman)
+        const getSeating = () => {
+          if (golfCart.title.includes("Carrier 6") || golfCart.title.includes("Forester 6")) return "6 passengers";
+          if (golfCart.title.includes("Carrier 8")) return "8 passengers";
+          if (golfCart.title.includes("Forester 4")) return "4 passengers";
+          if (golfCart.title.includes("Turfman")) return "2 passengers";
+          return "4 passengers";
+        };
         return {
           topSpeed: "19 mph",
           range: "30-45 miles",
@@ -132,7 +140,7 @@ export default function VehicleDetail() {
           width: "48 inches",
           height: "72 inches",
           wheelbase: "66 inches",
-          seating: "Variable",
+          seating: getSeating(),
           payload: "800 lbs",
           groundClearance: "6 inches",
           batteryType: "Lead Acid"
