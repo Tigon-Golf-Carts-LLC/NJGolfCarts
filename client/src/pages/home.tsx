@@ -141,7 +141,7 @@ export default function Home() {
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
               {[1, 2, 3].map((i) => (
                 <Card key={i} className="animate-pulse">
-                  <div className="h-48 bg-gray-200"></div>
+                  <div className="aspect-square bg-gray-200"></div>
                   <CardContent className="p-6">
                     <div className="h-6 bg-gray-200 rounded mb-2"></div>
                     <div className="h-4 bg-gray-200 rounded mb-4"></div>
@@ -157,7 +157,7 @@ export default function Home() {
                   <img
                     src={cart.imageUrl}
                     alt={cart.title}
-                    className="w-full h-48 object-cover"
+                    className="w-full aspect-square object-cover"
                   />
                   <CardContent className="p-6">
                     <div className="flex justify-between items-start mb-2">

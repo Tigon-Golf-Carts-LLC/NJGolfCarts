@@ -82,7 +82,7 @@ export default function Inventory() {
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
               {[...Array(6)].map((_, i) => (
                 <div key={i} className="animate-pulse">
-                  <div className="bg-gray-200 h-48 rounded-lg mb-4"></div>
+                  <div className="bg-gray-200 aspect-square rounded-lg mb-4"></div>
                   <div className="h-4 bg-gray-200 rounded w-3/4 mb-2"></div>
                   <div className="h-3 bg-gray-200 rounded w-full mb-4"></div>
                   <div className="h-6 bg-gray-200 rounded w-20"></div>
@@ -99,7 +99,7 @@ export default function Inventory() {
                   <img
                     src={cart.imageUrl}
                     alt={cart.title}
-                    className="w-full h-48 object-cover"
+                    className="w-full aspect-square object-cover"
                   />
                   <div className="p-6">
                     <div className="flex justify-between items-start mb-2">
