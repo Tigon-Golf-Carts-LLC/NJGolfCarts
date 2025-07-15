@@ -25,13 +25,11 @@ export default function Navigation() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center py-4">
           <Link href="/" className="flex items-center space-x-3">
-            <div className="w-12 h-12 bg-primary rounded-full flex items-center justify-center">
-              <MapPin className="text-white w-6 h-6" />
-            </div>
-            <div>
-              <h1 className="text-xl font-bold text-primary">NJ Golf Carts</h1>
-              <p className="text-sm text-gray-600">Premium Golf Cart Dealership</p>
-            </div>
+            <img
+              src="/nj-golf-carts-logo.png"
+              alt="New Jersey Golf Carts Logo"
+              className="h-12 w-auto"
+            />
           </Link>
           
           {/* Desktop Navigation */}
