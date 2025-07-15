@@ -66,6 +66,11 @@ export default function VehicleDetail() {
   const getVehicleSpecs = () => {
     if (isEvolution) {
       if (golfCart.title.includes("D6")) {
+        const getSeating = () => {
+          if (golfCart.title.includes("GT4") || golfCart.title.includes("XT4")) return "4 passengers";
+          if (golfCart.title.includes("GT6") || golfCart.title.includes("XT6")) return "6 passengers";
+          return "4 passengers";
+        };
         return {
           topSpeed: "19 mph",
           range: "30-45 miles",
@@ -75,7 +80,7 @@ export default function VehicleDetail() {
           width: "48 inches",
           height: "72 inches",
           wheelbase: "66 inches",
-          seating: golfCart.title.includes("6") ? "6 passengers" : "4 passengers",
+          seating: getSeating(),
           payload: "800 lbs",
           groundClearance: "6 inches",
           batteryType: "Lithium Ion"
