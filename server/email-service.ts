@@ -5,8 +5,8 @@ import type { InsertContactInquiry } from '@shared/schema';
 export async function sendContactEmailSimple(inquiry: InsertContactInquiry) {
   try {
     const emailContent = {
-      to: 'support@tigongolfcarts.com',
-      subject: `New Contact Inquiry from ${inquiry.firstName} ${inquiry.lastName}`,
+      to: 'sales@tigongolfcarts.com',
+      subject: '[NJGolfCarts.com] Inquiry',
       timestamp: new Date().toISOString(),
       content: {
         name: `${inquiry.firstName} ${inquiry.lastName}`,
@@ -77,8 +77,8 @@ async function sendWithEtherealOrSMTP(inquiry: InsertContactInquiry) {
 
     const mailOptions = {
       from: process.env.EMAIL_FROM || '"NJ Golf Carts" <noreply@njgolfcarts.com>',
-      to: 'support@tigongolfcarts.com',
-      subject: `New Contact Inquiry from ${inquiry.firstName} ${inquiry.lastName}`,
+      to: 'sales@tigongolfcarts.com',
+      subject: '[NJGolfCarts.com] Inquiry',
       html: `
         <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto;">
           <h2 style="color: #2563eb; border-bottom: 2px solid #2563eb; padding-bottom: 10px;">
