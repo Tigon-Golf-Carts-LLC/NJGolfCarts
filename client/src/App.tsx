@@ -39,6 +39,29 @@ import SussexCountyGolfCarts from "@/pages/sussex-county-golf-carts";
 import UnionCountyGolfCarts from "@/pages/union-county-golf-carts";
 import WarrenCountyGolfCarts from "@/pages/warren-county-golf-carts";
 
+// County Rental Pages
+import AtlanticCountyGolfCartRentals from "@/pages/rentals/atlantic-county-golf-cart-rentals";
+import BergenCountyGolfCartRentals from "@/pages/rentals/bergen-county-golf-cart-rentals";
+import BurlingtonCountyGolfCartRentals from "@/pages/rentals/burlington-county-golf-cart-rentals";
+import CamdenCountyGolfCartRentals from "@/pages/rentals/camden-county-golf-cart-rentals";
+import CapeMayCountyGolfCartRentals from "@/pages/rentals/cape-may-county-golf-cart-rentals";
+import CumberlandCountyGolfCartRentals from "@/pages/rentals/cumberland-county-golf-cart-rentals";
+import EssexCountyGolfCartRentals from "@/pages/rentals/essex-county-golf-cart-rentals";
+import GloucesterCountyGolfCartRentals from "@/pages/rentals/gloucester-county-golf-cart-rentals";
+import HudsonCountyGolfCartRentals from "@/pages/rentals/hudson-county-golf-cart-rentals";
+import HunterdonCountyGolfCartRentals from "@/pages/rentals/hunterdon-county-golf-cart-rentals";
+import MercerCountyGolfCartRentals from "@/pages/rentals/mercer-county-golf-cart-rentals";
+import MiddlesexCountyGolfCartRentals from "@/pages/rentals/middlesex-county-golf-cart-rentals";
+import MonmouthCountyGolfCartRentals from "@/pages/rentals/monmouth-county-golf-cart-rentals";
+import MorrisCountyGolfCartRentals from "@/pages/rentals/morris-county-golf-cart-rentals";
+import OceanCountyGolfCartRentals from "@/pages/rentals/ocean-county-golf-cart-rentals";
+import PassaicCountyGolfCartRentals from "@/pages/rentals/passaic-county-golf-cart-rentals";
+import SalemCountyGolfCartRentals from "@/pages/rentals/salem-county-golf-cart-rentals";
+import SomersetCountyGolfCartRentals from "@/pages/rentals/somerset-county-golf-cart-rentals";
+import SussexCountyGolfCartRentals from "@/pages/rentals/sussex-county-golf-cart-rentals";
+import UnionCountyGolfCartRentals from "@/pages/rentals/union-county-golf-cart-rentals";
+import WarrenCountyGolfCartRentals from "@/pages/rentals/warren-county-golf-cart-rentals";
+
 function ScrollToTop() {
   const [location] = useLocation();
 
@@ -87,6 +110,29 @@ function Router() {
         <Route path="/sussex-county-golf-carts" component={SussexCountyGolfCarts} />
         <Route path="/union-county-golf-carts" component={UnionCountyGolfCarts} />
         <Route path="/warren-county-golf-carts" component={WarrenCountyGolfCarts} />
+        
+        {/* County Rental Pages */}
+        <Route path="/rentals/atlantic-county-golf-cart-rentals" component={AtlanticCountyGolfCartRentals} />
+        <Route path="/rentals/bergen-county-golf-cart-rentals" component={BergenCountyGolfCartRentals} />
+        <Route path="/rentals/burlington-county-golf-cart-rentals" component={BurlingtonCountyGolfCartRentals} />
+        <Route path="/rentals/camden-county-golf-cart-rentals" component={CamdenCountyGolfCartRentals} />
+        <Route path="/rentals/cape-may-county-golf-cart-rentals" component={CapeMayCountyGolfCartRentals} />
+        <Route path="/rentals/cumberland-county-golf-cart-rentals" component={CumberlandCountyGolfCartRentals} />
+        <Route path="/rentals/essex-county-golf-cart-rentals" component={EssexCountyGolfCartRentals} />
+        <Route path="/rentals/gloucester-county-golf-cart-rentals" component={GloucesterCountyGolfCartRentals} />
+        <Route path="/rentals/hudson-county-golf-cart-rentals" component={HudsonCountyGolfCartRentals} />
+        <Route path="/rentals/hunterdon-county-golf-cart-rentals" component={HunterdonCountyGolfCartRentals} />
+        <Route path="/rentals/mercer-county-golf-cart-rentals" component={MercerCountyGolfCartRentals} />
+        <Route path="/rentals/middlesex-county-golf-cart-rentals" component={MiddlesexCountyGolfCartRentals} />
+        <Route path="/rentals/monmouth-county-golf-cart-rentals" component={MonmouthCountyGolfCartRentals} />
+        <Route path="/rentals/morris-county-golf-cart-rentals" component={MorrisCountyGolfCartRentals} />
+        <Route path="/rentals/ocean-county-golf-cart-rentals" component={OceanCountyGolfCartRentals} />
+        <Route path="/rentals/passaic-county-golf-cart-rentals" component={PassaicCountyGolfCartRentals} />
+        <Route path="/rentals/salem-county-golf-cart-rentals" component={SalemCountyGolfCartRentals} />
+        <Route path="/rentals/somerset-county-golf-cart-rentals" component={SomersetCountyGolfCartRentals} />
+        <Route path="/rentals/sussex-county-golf-cart-rentals" component={SussexCountyGolfCartRentals} />
+        <Route path="/rentals/union-county-golf-cart-rentals" component={UnionCountyGolfCartRentals} />
+        <Route path="/rentals/warren-county-golf-cart-rentals" component={WarrenCountyGolfCartRentals} />
         
         <Route component={NotFound} />
       </Switch>

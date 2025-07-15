@@ -6,7 +6,7 @@ import Footer from "@/components/footer";
 import SEOHead from "@/components/seo-head";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { Phone, MapPin, Clock, Award, Users, DollarSign, Leaf, ArrowRight } from "lucide-react";
+import { Phone, MapPin, Clock, Award, Users, DollarSign, Leaf, ArrowRight, Calendar } from "lucide-react";
 
 export default function MiddlesexCountyGolfCarts() {
   useEffect(() => {
@@ -218,6 +218,12 @@ export default function MiddlesexCountyGolfCarts() {
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button size="lg" asChild className="bg-green-600 hover:bg-green-700">
               <Link href="/contact">Get Started</Link>
+            <Button size="lg" asChild className="bg-accent hover:bg-accent/90">
+              <Link href="/rentals/middlesex-county-golf-cart-rentals">
+                <Calendar className="mr-2 h-5 w-5" />
+                Golf Cart Rentals
+              </Link>
+            </Button>
             </Button>
             <Button size="lg" variant="outline" asChild className="bg-white text-blue-900 hover:bg-blue-100 border-2 border-white">
               <a href="tel:1-844-844-6638">
