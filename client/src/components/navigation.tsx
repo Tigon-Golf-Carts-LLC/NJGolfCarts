@@ -30,6 +30,9 @@ export default function Navigation() {
               alt="New Jersey Golf Carts Logo"
               className="h-12 w-auto"
             />
+            <div>
+              <h1 className="text-xl font-bold text-primary">New Jersey Golf Cart Dealerships</h1>
+            </div>
           </Link>
           
           {/* Desktop Navigation */}
