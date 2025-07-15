@@ -80,7 +80,7 @@ export default function About() {
                 every cart we sell meets the highest standards of quality and reliability.
               </p>
               <Button size="lg" className="bg-primary hover:bg-primary/90">
-                Visit Our Showroom
+                Visit Our Showrooms
                 <ArrowRight className="ml-2 h-5 w-5" />
               </Button>
             </div>
