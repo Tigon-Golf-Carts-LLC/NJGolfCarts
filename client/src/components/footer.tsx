@@ -63,7 +63,9 @@ export default function Footer() {
 
         <div className="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
           <p>&copy; 2025 NJ Golf Carts. All rights reserved. | <Link href="/privacy-policy" className="hover:text-white">Privacy Policy</Link> | <Link href="/terms-of-service" className="hover:text-white">Terms of Service</Link></p>
-          <p className="mt-2">Serving all of New Jersey including Newark, Jersey City, Paterson, Elizabeth, Edison, and surrounding areas.</p>
+          <p className="mt-2">
+            <a href="https://tigongolfcarts.com/new-jersey/" target="_blank" rel="dofollow" className="hover:text-white">New Jersey Golf Carts</a> Serving all of New Jersey including Atlantic County, Bergen County, Burlington County, Camden County, Cape May County, Cumberland County, Essex County, Gloucester County, Hudson County, Hunterdon County, Mercer County, Middlesex County, Monmouth County, Morris County, Ocean County, Passaic County, Salem County, Somerset County, Sussex County, Union County, Warren County.
+          </p>
         </div>
       </div>
     </footer>
