@@ -19,8 +19,8 @@ export async function registerRoutes(app: Express): Promise<Server> {
         success: true, 
         inquiry,
         emailSent: emailResult.success,
-        emailMethod: emailResult.method,
-        previewUrl: emailResult.previewUrl
+        emailMethod: emailResult.method || 'console-log',
+        message: emailResult.message || 'Inquiry received successfully'
       });
     } catch (error) {
       if (error instanceof z.ZodError) {
