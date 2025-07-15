@@ -151,6 +151,7 @@ export default function VehicleDetail() {
         if (golfCart.title.includes("XXL")) return "8 passengers";
         if (golfCart.title.includes("6")) return "6 passengers";
         if (golfCart.title.includes("4")) return "4 passengers";
+        if (golfCart.title.includes("City") || golfCart.title.includes("Nomad")) return "6 passengers";
         return "2-4 passengers";
       };
       return {
