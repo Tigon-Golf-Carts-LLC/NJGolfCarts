@@ -41,12 +41,12 @@ export default function BurlingtonCountyGolfCarts() {
   ];
 
   const brands = [
-    { name: "Club Car", logo: "/brand-logos/clubcar.png" },
-    { name: "EZ-GO", logo: "/brand-logos/ezgo.png" },
-    { name: "Yamaha", logo: "/brand-logos/yamaha.png" },
-    { name: "Garia", logo: "/brand-logos/garia.png" },
-    { name: "Tomberlin", logo: "/brand-logos/tomberlin.png" },
-    { name: "StarEV", logo: "/brand-logos/starev.png" }
+    { name: "EVOLUTION", logo: "/brand-logos/evolution.png" },
+    { name: "DENAGO", logo: "/brand-logos/denago.png" },
+    { name: "SWIFT EV", logo: "/brand-logos/swift-ev.png" },
+    { name: "ICON", logo: "/brand-logos/icon.png" },
+    { name: "CLUB CAR", logo: "/brand-logos/clubcar.png" },
+    { name: "EZ-GO", logo: "/brand-logos/ezgo.png" }
   ];
 
   return (
@@ -109,9 +109,9 @@ export default function BurlingtonCountyGolfCarts() {
       {/* Brands Section */}
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-3xl font-bold text-center mb-4">Authorized Dealer</h2>
+          <h2 className="text-3xl font-bold text-center mb-4">Top Golf Cart Brands</h2>
           <p className="text-center text-gray-600 mb-12">
-            We're proud to represent the industry's leading golf cart manufacturers in Burlington County
+            We carry the top golf cart brands in Burlington County
           </p>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8">
             {brands.map((brand, index) => (
