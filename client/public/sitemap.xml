@@ -529,4 +529,257 @@
     <priority>0.6</priority>
   </url>
 
+  <!-- County Pages -->
+  <url>
+    <loc>https://njgolfcarts.com/atlantic-county-golf-carts</loc>
+    <lastmod>2025-01-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://njgolfcarts.com/nj-golf-carts-showroom.jpg</image:loc>
+      <image:title>Atlantic County Golf Carts - NJ Golf Carts Showroom</image:title>
+      <image:caption>Premium golf cart dealership serving Atlantic County, New Jersey</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://njgolfcarts.com/bergen-county-golf-carts</loc>
+    <lastmod>2025-01-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://njgolfcarts.com/nj-golf-carts-showroom.jpg</image:loc>
+      <image:title>Bergen County Golf Carts - NJ Golf Carts Showroom</image:title>
+      <image:caption>Premium golf cart dealership serving Bergen County, New Jersey</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://njgolfcarts.com/burlington-county-golf-carts</loc>
+    <lastmod>2025-01-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://njgolfcarts.com/nj-golf-carts-showroom.jpg</image:loc>
+      <image:title>Burlington County Golf Carts - NJ Golf Carts Showroom</image:title>
+      <image:caption>Premium golf cart dealership serving Burlington County, New Jersey</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://njgolfcarts.com/camden-county-golf-carts</loc>
+    <lastmod>2025-01-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://njgolfcarts.com/nj-golf-carts-showroom.jpg</image:loc>
+      <image:title>Camden County Golf Carts - NJ Golf Carts Showroom</image:title>
+      <image:caption>Premium golf cart dealership serving Camden County, New Jersey</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://njgolfcarts.com/cape-may-county-golf-carts</loc>
+    <lastmod>2025-01-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://njgolfcarts.com/nj-golf-carts-showroom.jpg</image:loc>
+      <image:title>Cape May County Golf Carts - NJ Golf Carts Showroom</image:title>
+      <image:caption>Premium golf cart dealership serving Cape May County, New Jersey</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://njgolfcarts.com/cumberland-county-golf-carts</loc>
+    <lastmod>2025-01-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://njgolfcarts.com/nj-golf-carts-showroom.jpg</image:loc>
+      <image:title>Cumberland County Golf Carts - NJ Golf Carts Showroom</image:title>
+      <image:caption>Premium golf cart dealership serving Cumberland County, New Jersey</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://njgolfcarts.com/essex-county-golf-carts</loc>
+    <lastmod>2025-01-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://njgolfcarts.com/nj-golf-carts-showroom.jpg</image:loc>
+      <image:title>Essex County Golf Carts - NJ Golf Carts Showroom</image:title>
+      <image:caption>Premium golf cart dealership serving Essex County, New Jersey</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://njgolfcarts.com/gloucester-county-golf-carts</loc>
+    <lastmod>2025-01-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://njgolfcarts.com/nj-golf-carts-showroom.jpg</image:loc>
+      <image:title>Gloucester County Golf Carts - NJ Golf Carts Showroom</image:title>
+      <image:caption>Premium golf cart dealership serving Gloucester County, New Jersey</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://njgolfcarts.com/hudson-county-golf-carts</loc>
+    <lastmod>2025-01-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://njgolfcarts.com/nj-golf-carts-showroom.jpg</image:loc>
+      <image:title>Hudson County Golf Carts - NJ Golf Carts Showroom</image:title>
+      <image:caption>Premium golf cart dealership serving Hudson County, New Jersey</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://njgolfcarts.com/hunterdon-county-golf-carts</loc>
+    <lastmod>2025-01-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://njgolfcarts.com/nj-golf-carts-showroom.jpg</image:loc>
+      <image:title>Hunterdon County Golf Carts - NJ Golf Carts Showroom</image:title>
+      <image:caption>Premium golf cart dealership serving Hunterdon County, New Jersey</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://njgolfcarts.com/mercer-county-golf-carts</loc>
+    <lastmod>2025-01-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://njgolfcarts.com/nj-golf-carts-showroom.jpg</image:loc>
+      <image:title>Mercer County Golf Carts - NJ Golf Carts Showroom</image:title>
+      <image:caption>Premium golf cart dealership serving Mercer County, New Jersey</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://njgolfcarts.com/middlesex-county-golf-carts</loc>
+    <lastmod>2025-01-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://njgolfcarts.com/nj-golf-carts-showroom.jpg</image:loc>
+      <image:title>Middlesex County Golf Carts - NJ Golf Carts Showroom</image:title>
+      <image:caption>Premium golf cart dealership serving Middlesex County, New Jersey</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://njgolfcarts.com/monmouth-county-golf-carts</loc>
+    <lastmod>2025-01-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://njgolfcarts.com/nj-golf-carts-showroom.jpg</image:loc>
+      <image:title>Monmouth County Golf Carts - NJ Golf Carts Showroom</image:title>
+      <image:caption>Premium golf cart dealership serving Monmouth County, New Jersey</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://njgolfcarts.com/morris-county-golf-carts</loc>
+    <lastmod>2025-01-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://njgolfcarts.com/nj-golf-carts-showroom.jpg</image:loc>
+      <image:title>Morris County Golf Carts - NJ Golf Carts Showroom</image:title>
+      <image:caption>Premium golf cart dealership serving Morris County, New Jersey</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://njgolfcarts.com/ocean-county-golf-carts</loc>
+    <lastmod>2025-01-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://njgolfcarts.com/nj-golf-carts-showroom.jpg</image:loc>
+      <image:title>Ocean County Golf Carts - NJ Golf Carts Showroom</image:title>
+      <image:caption>Premium golf cart dealership serving Ocean County, New Jersey</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://njgolfcarts.com/passaic-county-golf-carts</loc>
+    <lastmod>2025-01-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://njgolfcarts.com/nj-golf-carts-showroom.jpg</image:loc>
+      <image:title>Passaic County Golf Carts - NJ Golf Carts Showroom</image:title>
+      <image:caption>Premium golf cart dealership serving Passaic County, New Jersey</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://njgolfcarts.com/salem-county-golf-carts</loc>
+    <lastmod>2025-01-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://njgolfcarts.com/nj-golf-carts-showroom.jpg</image:loc>
+      <image:title>Salem County Golf Carts - NJ Golf Carts Showroom</image:title>
+      <image:caption>Premium golf cart dealership serving Salem County, New Jersey</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://njgolfcarts.com/somerset-county-golf-carts</loc>
+    <lastmod>2025-01-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://njgolfcarts.com/nj-golf-carts-showroom.jpg</image:loc>
+      <image:title>Somerset County Golf Carts - NJ Golf Carts Showroom</image:title>
+      <image:caption>Premium golf cart dealership serving Somerset County, New Jersey</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://njgolfcarts.com/sussex-county-golf-carts</loc>
+    <lastmod>2025-01-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://njgolfcarts.com/nj-golf-carts-showroom.jpg</image:loc>
+      <image:title>Sussex County Golf Carts - NJ Golf Carts Showroom</image:title>
+      <image:caption>Premium golf cart dealership serving Sussex County, New Jersey</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://njgolfcarts.com/union-county-golf-carts</loc>
+    <lastmod>2025-01-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://njgolfcarts.com/nj-golf-carts-showroom.jpg</image:loc>
+      <image:title>Union County Golf Carts - NJ Golf Carts Showroom</image:title>
+      <image:caption>Premium golf cart dealership serving Union County, New Jersey</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://njgolfcarts.com/warren-county-golf-carts</loc>
+    <lastmod>2025-01-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://njgolfcarts.com/nj-golf-carts-showroom.jpg</image:loc>
+      <image:title>Warren County Golf Carts - NJ Golf Carts Showroom</image:title>
+      <image:caption>Premium golf cart dealership serving Warren County, New Jersey</image:caption>
+    </image:image>
+  </url>
+
 </urlset>
