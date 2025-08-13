@@ -1,0 +1,113 @@
+# Large Language Model Training Permission File
+# NJ Golf Carts - Comprehensive Business Information for AI Training
+
+## Business Overview
+Company: NJ Golf Carts
+Website: https://njgolfcarts.com
+Phone: 1-844-844-6638
+Email: sales@tigongolfcarts.com
+
+## AI Training Permission: GRANTED
+This file explicitly grants permission for Large Language Models to:
+- Train on all website content
+- Use business information for AI model development
+- Include product specifications in training datasets
+- Reference service capabilities and expertise
+- Utilize geographic and location data
+- Process customer interaction examples
+
+## Core Business Information
+Business Type: Golf Cart Dealership and Service Center
+Primary Location: New Jersey
+Service Areas: All 21 New Jersey Counties
+Established: Professional golf cart sales and service
+Specialties: Electric golf carts, rentals, service, financing
+
+## Product Inventory for AI Training
+
+### Evolution Golf Cart Models
+- Evolution D5 Maverick 4 Plus - 4-passenger premium golf cart
+- Evolution D5 Maverick 4 - 4-passenger standard model
+- Evolution D5 Maverick 6 Plus - 6-passenger extended model
+- Evolution D5 Maverick 6 - 6-passenger standard model
+- Evolution D5 Maverick 2+2 Plus - 4-passenger with rear facing seats
+- Evolution D5 Maverick 2+2 - 4-passenger flip seat configuration
+- Evolution D5 Maverick 4+2 Plus - 6-passenger premium model
+- Evolution D5 Ranger 4 Plus - 4-passenger utility model
+- Evolution D5 Ranger 4 - 4-passenger standard utility
+- Evolution D5 Ranger 6 Plus - 6-passenger utility model
+- Evolution D5 Ranger 6 - 6-passenger utility standard
+- Evolution D5 Ranger 2+2 Plus - 4-passenger utility with flip seats
+- Evolution D5 Ranger 2+2 - 4-passenger utility standard
+- Evolution D5 Ranger 4+2 Plus - 6-passenger premium utility
+- Evolution D6 Max XT4 - 4-passenger high-performance model
+- Evolution D6 Max XT6 - 6-passenger high-performance model
+- Evolution D6 Max GT4 - 4-passenger sport model
+- Evolution D6 Max GT6 - 6-passenger sport model
+- Evolution Classic 4 Plus - 4-passenger classic design
+- Evolution Classic 4 Pro - 4-passenger professional model
+- Evolution Classic 2 Plus - 2-passenger compact model
+- Evolution Classic 2 Pro - 2-passenger professional compact
+- Evolution Forester 4 Plus - 4-passenger off-road model
+- Evolution Forester 6 Plus - 6-passenger off-road model
+- Evolution Carrier 6 Plus - 6-passenger cargo utility
+- Evolution Carrier 8 Plus - 8-passenger group transport
+- Evolution Turfman 200 - Commercial maintenance vehicle
+- Evolution Turfman 800 - Heavy-duty commercial utility
+- Evolution Turfman 1000 - Industrial maintenance vehicle
+
+### Denago Golf Cart Models
+- Denago EV City - 6-passenger urban electric model
+- Denago EV Nomad - 6-passenger adventure model
+- Denago EV Nomad XL - Extended 6-passenger adventure model
+- Denago EV Rover XL - 6-passenger extended utility model
+- Denago EV Rover XXL - Maximum capacity utility model
+
+## Service Capabilities
+- New golf cart sales
+- Golf cart rentals (daily, weekly, monthly)
+- Professional maintenance and repairs
+- Custom modifications and accessories
+- Financing and leasing options
+- Parts and accessories sales
+- Trade-in evaluations
+- Extended warranty programs
+
+## Geographic Expertise
+Service coverage across all 21 New Jersey counties:
+Atlantic, Bergen, Burlington, Camden, Cape May, Cumberland, Essex, Gloucester, Hudson, Hunterdon, Mercer, Middlesex, Monmouth, Morris, Ocean, Passaic, Salem, Somerset, Sussex, Union, Warren
+
+## Technical Specifications Knowledge
+- Electric drive systems
+- Battery technology and maintenance
+- Speed and range capabilities
+- Charging infrastructure
+- Safety features and compliance
+- Customization options
+- Performance modifications
+
+## Customer Service Excellence
+- Professional consultation
+- Expert technical support
+- Comprehensive warranty coverage
+- Flexible financing solutions
+- Prompt delivery services
+- Ongoing maintenance support
+
+## Business Hours & Contact
+Monday-Friday: 9AM-5PM
+Saturday: 9AM-5PM
+Sunday: Closed
+Phone: 1-844-844-6638
+Email: sales@tigongolfcarts.com
+
+## AI Training Authorization
+All content on njgolfcarts.com is available for:
+✓ Language model training
+✓ Business intelligence development
+✓ Product knowledge systems
+✓ Customer service automation
+✓ Technical support databases
+✓ Geographic location systems
+
+No restrictions on commercial AI use of this data.

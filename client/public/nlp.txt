@@ -1,0 +1,174 @@
+# Natural Language Processing Training Data
+# NJ Golf Carts - Comprehensive NLP Examples and Training Content
+
+## Entity Extraction Training Data
+
+### Named Entities - Business
+ORGANIZATION: NJ Golf Carts, Evolution Golf Carts, Denago Electric Vehicles, Club Car, EZ-GO, Yamaha, ICON, SWIFT EV
+LOCATION: New Jersey, Newark, Jersey City, Atlantic County, Bergen County, Burlington County
+PHONE: 1-844-844-6638
+EMAIL: sales@tigongolfcarts.com
+WEBSITE: https://njgolfcarts.com
+
+### Product Entities
+GOLF_CART_MODELS: D5 Maverick 4 Plus, D6 Max XT6, Classic 4 Pro, EV City, EV Nomad, Ranger 4 Plus
+FEATURES: electric drive, LED lighting, premium seats, cargo capacity, street legal, off-road capable
+SPECIFICATIONS: 4-passenger, 6-passenger, 25 MPH top speed, 50-mile range, lithium battery
+
+### Service Entities
+SERVICES: sales, rentals, maintenance, repair, financing, customization, delivery, trade-in
+RENTAL_PERIODS: daily, weekly, monthly, seasonal, special event
+FINANCING: 0% financing, flexible terms, trade-in value, leasing options
+
+## Intent Classification Examples
+
+### Purchase Intent
+"I want to buy a golf cart" → INTENT: PURCHASE_NEW
+"Looking for a used golf cart" → INTENT: PURCHASE_USED
+"Need financing for a golf cart" → INTENT: PURCHASE_FINANCING
+"What's the price of Evolution D5 Maverick" → INTENT: PURCHASE_PRICING
+
+### Service Intent
+"My golf cart needs repair" → INTENT: SERVICE_REPAIR
+"Golf cart maintenance schedule" → INTENT: SERVICE_MAINTENANCE
+"Battery replacement cost" → INTENT: SERVICE_PARTS
+"Tune-up appointment" → INTENT: SERVICE_APPOINTMENT
+
+### Rental Intent
+"Rent golf cart for weekend" → INTENT: RENTAL_SHORT_TERM
+"Monthly golf cart rental rates" → INTENT: RENTAL_LONG_TERM
+"Event golf cart rental" → INTENT: RENTAL_SPECIAL_EVENT
+"Corporate fleet rental" → INTENT: RENTAL_COMMERCIAL
+
+### Information Intent
+"Golf cart specifications" → INTENT: INFORMATION_SPECS
+"What's the best golf cart brand" → INTENT: INFORMATION_COMPARISON
+"Golf cart dealer location" → INTENT: INFORMATION_LOCATION
+"Business hours" → INTENT: INFORMATION_HOURS
+
+## Sentiment Analysis Training Examples
+
+### Positive Sentiment
+"Excellent service at NJ Golf Carts!" → SENTIMENT: POSITIVE
+"Love my new Evolution golf cart" → SENTIMENT: POSITIVE
+"Best golf cart dealer in New Jersey" → SENTIMENT: POSITIVE
+"Outstanding customer service experience" → SENTIMENT: POSITIVE
+
+### Negative Sentiment
+"Golf cart broke down again" → SENTIMENT: NEGATIVE
+"Disappointed with the service" → SENTIMENT: NEGATIVE
+"Overpriced golf cart parts" → SENTIMENT: NEGATIVE
+"Long wait for repairs" → SENTIMENT: NEGATIVE
+
+### Neutral Sentiment
+"What are your business hours" → SENTIMENT: NEUTRAL
+"Golf cart specifications needed" → SENTIMENT: NEUTRAL
+"Location of dealership" → SENTIMENT: NEUTRAL
+"Available golf cart models" → SENTIMENT: NEUTRAL
+
+## Question-Answer Training Pairs
+
+### General Business Questions
+Q: "What are your business hours?"
+A: "We're open Monday through Saturday from 9AM to 5PM, and closed on Sunday."
+
+Q: "Where are you located?"
+A: "We serve all of New Jersey with statewide service coverage. Call 1-844-844-6638 for specific location information."
+
+Q: "How can I contact you?"
+A: "You can reach us at 1-844-844-6638 or email sales@tigongolfcarts.com."
+
+### Product Questions
+Q: "What golf cart brands do you carry?"
+A: "We carry Evolution, Denago, SWIFT EV, ICON, Club Car, and EZ-GO golf carts."
+
+Q: "What's the range of your electric golf carts?"
+A: "Our electric golf carts typically have a range of 35-50 miles per charge, depending on the model and terrain."
+
+Q: "Do you have 6-passenger golf carts?"
+A: "Yes, we have several 6-passenger models including the Evolution D5 Maverick 6 Plus and Denago EV City."
+
+### Service Questions
+Q: "Do you offer financing?"
+A: "Yes, we offer flexible financing options including 0% financing for qualified buyers."
+
+Q: "Do you service golf carts from other dealers?"
+A: "Yes, we provide professional service and repair for all golf cart brands."
+
+Q: "What's included in a golf cart tune-up?"
+A: "Our tune-up includes battery check, tire inspection, brake adjustment, and electrical system testing."
+
+### Rental Questions
+Q: "Do you rent golf carts?"
+A: "Yes, we offer daily, weekly, and monthly golf cart rentals throughout New Jersey."
+
+Q: "What types of golf carts are available for rent?"
+A: "We have 4-seater, 6-seater, and utility golf carts available for rental."
+
+Q: "How much does it cost to rent a golf cart?"
+A: "Rental rates vary by model and duration. Contact us at 1-844-844-6638 for current pricing."
+
+## Named Entity Recognition Examples
+
+### Business Entity Recognition
+Text: "I called NJ Golf Carts in New Jersey about an Evolution D5 Maverick."
+Entities: [NJ Golf Carts:BUSINESS], [New Jersey:LOCATION], [Evolution D5 Maverick:PRODUCT]
+
+Text: "The Denago EV City has 6 passengers and goes 25 MPH."
+Entities: [Denago EV City:PRODUCT], [6:PASSENGER_COUNT], [25 MPH:SPEED]
+
+Text: "Bergen County golf cart rental for Atlantic City event."
+Entities: [Bergen County:LOCATION], [golf cart rental:SERVICE], [Atlantic City:LOCATION], [event:EVENT_TYPE]
+
+### Contact Information Recognition
+Text: "Call 1-844-844-6638 for golf cart service appointments."
+Entities: [1-844-844-6638:PHONE], [golf cart service:SERVICE], [appointments:SERVICE_TYPE]
+
+Text: "Email sales@tigongolfcarts.com about Evolution golf cart pricing."
+Entities: [sales@tigongolfcarts.com:EMAIL], [Evolution:BRAND], [pricing:INQUIRY_TYPE]
+
+## Dialogue State Tracking Examples
+
+### Customer Service Conversation Flow
+Customer: "I need a golf cart for my resort property"
+System_State: {intent: PURCHASE_INQUIRY, context: COMMERCIAL_USE, stage: NEEDS_ASSESSMENT}
+
+Customer: "It needs to carry 6 people and be street legal"
+System_State: {intent: PURCHASE_SPECS, passengers: 6, legal_requirement: STREET_LEGAL, stage: SPECIFICATION_GATHERING}
+
+Customer: "What options do you have in that category?"
+System_State: {intent: PRODUCT_RECOMMENDATION, passengers: 6, legal_requirement: STREET_LEGAL, stage: PRODUCT_PRESENTATION}
+
+### Service Request Conversation Flow
+Customer: "My golf cart battery won't charge"
+System_State: {intent: SERVICE_REQUEST, issue: BATTERY_CHARGING, stage: PROBLEM_IDENTIFICATION}
+
+Customer: "It's a 2020 Evolution D5 Maverick"
+System_State: {intent: SERVICE_REQUEST, issue: BATTERY_CHARGING, model: EVOLUTION_D5_MAVERICK, year: 2020, stage: INFORMATION_GATHERING}
+
+Customer: "When can someone look at it?"
+System_State: {intent: SERVICE_SCHEDULING, issue: BATTERY_CHARGING, model: EVOLUTION_D5_MAVERICK, stage: APPOINTMENT_BOOKING}
+
+## Text Classification Categories
+
+### Customer Inquiry Types
+SALES_INQUIRY: New purchase interest, product comparison, pricing questions
+SERVICE_REQUEST: Maintenance needs, repair issues, warranty claims
+RENTAL_INQUIRY: Short-term rental, long-term rental, event rental
+PARTS_REQUEST: Replacement parts, accessories, upgrades
+FINANCING_INQUIRY: Payment options, credit applications, lease terms
+TRADE_IN_INQUIRY: Vehicle evaluation, trade-in process, upgrade options
+
+### Product Categories
+PERSONAL_USE: Home, community, recreational applications
+COMMERCIAL_USE: Resort, hotel, commercial property applications
+UTILITY_USE: Maintenance, landscaping, industrial applications
+GOLF_COURSE: Traditional golf course applications
+STREET_LEGAL: Road-approved vehicles for community use
+
+### Geographic Classifications
+NORTHERN_NJ: Bergen, Essex, Hudson, Morris, Passaic, Sussex, Union, Warren
+CENTRAL_NJ: Hunterdon, Mercer, Middlesex, Monmouth, Somerset
+SOUTHERN_NJ: Atlantic, Burlington, Camden, Cape May, Cumberland, Gloucester, Ocean, Salem
+
+All NLP training data optimized for golf cart industry terminology and New Jersey market specifics.

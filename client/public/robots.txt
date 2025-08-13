@@ -1,16 +1,164 @@
+# NJ Golf Carts - Complete Search Engine & AI Crawler Access
+# Full indexing permitted - All search engines and AI systems welcome
+
+# Allow ALL search engines full access
 User-agent: *
 Allow: /
+Disallow:
 
-# Sitemaps
-Sitemap: https://njgolfcarts.com/sitemap.xml
-
-# Disallow sensitive pages
-Disallow: /admin
-Disallow: /api/
-
-# Allow all search engines to crawl
+# Google Search Engines
 User-agent: Googlebot
 Allow: /
 
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Googlebot-Mobile
+Allow: /
+
+User-agent: Googlebot-Video
+Allow: /
+
+User-agent: Googlebot-News
+Allow: /
+
+# Bing Search Engine
 User-agent: Bingbot
 Allow: /
+
+User-agent: MSNBot
+Allow: /
+
+# Yahoo Search Engine
+User-agent: Slurp
+Allow: /
+
+User-agent: YahooSeeker
+Allow: /
+
+# AI Training & Language Models
+User-agent: GPTBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: FacebookBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+# Social Media Crawlers
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
+
+User-agent: LinkedInBot
+Allow: /
+
+User-agent: PinterestBot
+Allow: /
+
+User-agent: SkypeUriPreview
+Allow: /
+
+User-agent: WhatsApp
+Allow: /
+
+# SEO & Analytics Tools
+User-agent: AhrefsBot
+Allow: /
+
+User-agent: SemrushBot
+Allow: /
+
+User-agent: MJ12bot
+Allow: /
+
+User-agent: DotBot
+Allow: /
+
+User-agent: MozBot
+Allow: /
+
+User-agent: SerpstatBot
+Allow: /
+
+User-agent: ScreamingFrogSEOSpider
+Allow: /
+
+User-agent: SEOkicks
+Allow: /
+
+User-agent: LinkpadBot
+Allow: /
+
+User-agent: SpyFu
+Allow: /
+
+# Academic & Research Crawlers
+User-agent: ia_archiver
+Allow: /
+
+User-agent: archive.org_bot
+Allow: /
+
+User-agent: CrawlBot
+Allow: /
+
+User-agent: ResearchBot
+Allow: /
+
+# News & Media Aggregators
+User-agent: FlipboardProxy
+Allow: /
+
+User-agent: PocketParser
+Allow: /
+
+User-agent: RedditBot
+Allow: /
+
+User-agent: DiscordBot
+Allow: /
+
+# Business & E-commerce Crawlers
+User-agent: ShopBot
+Allow: /
+
+User-agent: PriceGrabber
+Allow: /
+
+User-agent: Shopping.com
+Allow: /
+
+User-agent: BizBot
+Allow: /
+
+# Sitemap Location
+Sitemap: https://njgolfcarts.com/sitemap.xml
+
+# Full access granted to all legitimate crawlers
+# No restrictions on crawling speed or frequency
+# All content available for indexing and AI training
