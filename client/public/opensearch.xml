@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/">
+  <ShortName>NJ Golf Carts</ShortName>
+  <Description>Search NJ Golf Carts inventory, services, and information</Description>
+  <Tags>golf carts new jersey evolution denago service rentals</Tags>
+  <Contact>sales@tigongolfcarts.com</Contact>
+  <Url type="text/html" 
+       method="get" 
+       template="https://njgolfcarts.com/inventory?search={searchTerms}"/>
+  <Url type="application/rss+xml" 
+       rel="results" 
+       template="https://njgolfcarts.com/api/search/rss?q={searchTerms}"/>
+  <Url type="application/json" 
+       rel="results" 
+       template="https://njgolfcarts.com/api/search/json?q={searchTerms}"/>
+  <Url type="application/opensearchdescription+xml" 
+       rel="self" 
+       template="https://njgolfcarts.com/opensearch.xml"/>
+  <Url type="application/atom+xml" 
+       rel="results" 
+       template="https://njgolfcarts.com/api/search/atom?q={searchTerms}"/>
+  <Url type="text/html" 
+       rel="suggestions" 
+       template="https://njgolfcarts.com/api/search/suggestions?q={searchTerms}"/>
+  
+  <!-- Image for search engine -->
+  <Image height="16" width="16" type="image/x-icon">https://njgolfcarts.com/favicon.ico</Image>
+  <Image height="64" width="64" type="image/png">https://njgolfcarts.com/favicon.png</Image>
+  
+  <!-- Search suggestions -->
+  <Url type="application/x-suggestions+json" 
+       template="https://njgolfcarts.com/api/search/suggestions?q={searchTerms}"/>
+  
+  <!-- Language and encoding -->
+  <Language>en-us</Language>
+  <InputEncoding>UTF-8</InputEncoding>
+  <OutputEncoding>UTF-8</OutputEncoding>
+  
+  <!-- Syndication -->
+  <SyndicationRight>open</SyndicationRight>
+  <AdultContent>false</AdultContent>
+  
+  <!-- Developer information -->
+  <Developer>NJ Golf Carts Development Team</Developer>
+  <Attribution>Search provided by NJ Golf Carts - New Jersey's Premier Golf Cart Dealership</Attribution>
+  
+  <!-- Query information -->
+  <Query role="example" searchTerms="evolution d5 maverick" />
+  <Query role="example" searchTerms="denago ev city" />
+  <Query role="example" searchTerms="golf cart rental atlantic county" />
+  <Query role="example" searchTerms="golf cart service new jersey" />
+  
+  <!-- Search categories -->
+  <Url type="text/html" 
+       method="get" 
+       template="https://njgolfcarts.com/inventory?category=evolution&amp;search={searchTerms}"/>
+  <Url type="text/html" 
+       method="get" 
+       template="https://njgolfcarts.com/inventory?category=denago&amp;search={searchTerms}"/>
+  <Url type="text/html" 
+       method="get" 
+       template="https://njgolfcarts.com/rentals?county={searchTerms}"/>
+  <Url type="text/html" 
+       method="get" 
+       template="https://njgolfcarts.com/services?search={searchTerms}"/>
+  
+  <!-- Geographic search -->
+  <Url type="text/html" 
+       method="get" 
+       template="https://njgolfcarts.com/{searchTerms}-county-golf-carts"/>
+  
+  <!-- Mobile search -->
+  <Url type="text/html" 
+       method="get" 
+       template="https://njgolfcarts.com/m/search?q={searchTerms}"/>
+  
+  <!-- Voice search -->
+  <Url type="text/html" 
+       method="get" 
+       template="https://njgolfcarts.com/voice-search?q={searchTerms}"/>
+  
+</OpenSearchDescription>

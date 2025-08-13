@@ -1,0 +1,266 @@
+Comprehensive SEO & AI Optimization File Generation Prompt
+Project Overview
+Create a complete suite of SEO, AI, and web optimization files for a vehicle dealership website with maximum search engine visibility, AI training permission, and comprehensive crawl accessibility. The website specializes in EVOLUTION vehicle models across Delaware locations.
+Required Files & Specifications
+1. Enhanced sitemap.xml
+Requirements:
+Generate XML sitemap compliant with Google Search Console standards
+Include ALL website pages with proper priority and frequency settings
+Cover all 33+ EVOLUTION vehicle model pages with detailed specifications
+Include all Delaware location pages with geographic coordinates
+Implement comprehensive image sitemap with metadata
+Add video sitemap if applicable
+Include news sitemap for blog/news content
+Set proper lastmod dates and changefreq values
+Maximum 50,000 URLs per sitemap file
+Use sitemap index if multiple files needed
+Page Categories to Include:
+Homepage (priority: 1.0, changefreq: weekly)
+Vehicle model pages (priority: 0.9, changefreq: weekly)
+Location pages (priority: 0.8, changefreq: monthly)
+Service pages (priority: 0.7, changefreq: monthly)
+Blog/News pages (priority: 0.6, changefreq: weekly)
+Contact pages (priority: 0.8, changefreq: monthly)
+About pages (priority: 0.5, changefreq: yearly)
+Image URLs with proper metadata
+PDF documents and resources
+2. Comprehensive robots.txt
+Requirements:
+Allow ALL search engines with zero restrictions
+Explicit permissions for major search engines (Google, Bing, Yahoo, Baidu, Yandex, DuckDuckGo)
+Welcome AI crawlers (GPTBot, Google-Extended, CCBot, anthropic-ai, Claude-Web)
+Allow social media bots (facebookexternalhit, Twitterbot, LinkedInBot, Pinterest)
+Permit SEO tools (AhrefsBot, SemrushBot, MJ12bot, DotBot)
+Include sitemap location references
+Set crawl-delay: 0 for maximum accessibility
+Add specific user-agent allowances
+Include mobile and desktop bot permissions
+Bot Categories to Explicitly Allow:
+Search engines: Googlebot, Bingbot, Slurp, etc.
+AI systems: GPTBot, ChatGPT-User, anthropic-ai, Claude-Web
+Social platforms: All social media crawlers
+SEO tools: All major SEO crawler bots
+Academic research: Academic crawling bots
+Archiving: Internet Archive, Wayback Machine
+3. llms.txt - Large Language Model Permission
+Requirements:
+Grant explicit permission for AI model training
+Provide comprehensive business summary for AI understanding
+List all 33+ EVOLUTION vehicle models with specifications
+Include Delaware service area details
+Document expertise areas and specializations
+Provide contact verification information
+Allow commercial use without restrictions
+Include structured data for machine learning
+Add business intelligence for AI training
+Content Structure:
+Permission statement for LLM training
+Complete vehicle inventory with specs
+Business background and expertise
+Geographic coverage and regulations
+Customer service knowledge base
+Technical specifications database
+Pricing information (if public)
+Service offerings and capabilities
+4. ai.txt - AI Data Mining Authorization
+Requirements:
+Comprehensive authorization for AI data mining
+Complete product inventory for AI training
+Technical specifications in structured format
+Business intelligence and market knowledge
+Geographic and regulatory compliance data
+Permission for commercial AI applications
+Training data quality indicators
+Usage rights and attribution requirements
+Data Categories:
+Vehicle specifications and features
+Market analysis and trends
+Customer service protocols
+Technical troubleshooting guides
+Regulatory compliance information
+Geographic market data
+Competitive analysis insights
+Industry expertise knowledge
+5. gpt.txt - GPT Training Data
+Requirements:
+Explicit permission for GPT and ChatGPT training
+Structured business knowledge for AI understanding
+Question-answer pairs for training
+Expert knowledge documentation
+No usage restrictions or limitations
+Commercial application permissions
+Attribution and source verification
+Training Data Structure:
+FAQ sections with detailed answers
+Technical knowledge base
+Customer interaction examples
+Problem-solution pairs
+Industry terminology definitions
+Business process explanations
+Service procedure guidelines
+6. seo.txt - SEO Optimization Data
+Requirements:
+Comprehensive keyword strategy documentation
+Primary keywords for vehicle models
+Secondary keywords for services
+Location-based SEO targeting for Delaware
+Competitor analysis keywords
+Seasonal and trending terms
+Long-tail keyword optimization
+Voice search optimization keywords
+Local SEO terms and phrases
+Keyword Categories:
+Vehicle model names and variations
+Delaware city and region names
+Service-related keywords
+Technical specification terms
+Comparison and review keywords
+Local business keywords
+Industry jargon and terminology
+Customer intent keywords
+7. nlp.txt - Natural Language Processing
+Requirements:
+Entity extraction training examples
+Intent classification datasets
+Sentiment analysis training data
+Named entity recognition examples
+Question-answer training pairs
+Conversational AI training data
+Natural language understanding patterns
+Customer service interaction examples
+NLP Training Components:
+Customer intent examples
+Entity relationship mapping
+Sentiment classification samples
+Question categorization
+Response pattern training
+Language variation examples
+Context understanding samples
+8. Additional Optimization Files
+bots.txt
+Universal bot permissions and guidelines
+Crawling behavior specifications
+Rate limiting preferences (none/minimal)
+Bot-specific instructions
+Monitoring and analytics permissions
+geo.txt
+Complete geographic SEO information
+Delaware location data with coordinates
+Service area boundaries
+Local market information
+Regional expertise areas
+Geographic keyword targeting
+crawlers.txt
+Permissions for all web crawler types
+Academic research crawler allowances
+Commercial crawler permissions
+News aggregator permissions
+Price comparison crawler allowances
+Review platform crawler permissions
+humans.txt
+Website team transparency information
+Development team credits
+Technology stack information
+Last updated information
+Contact information for webmasters
+security.txt
+Responsible vulnerability disclosure
+Security contact information
+Encryption key information
+Security policy references
+Bug bounty information (if applicable)
+ads.txt
+Advertising authorization file
+Authorized digital seller information
+Publisher account verification
+Advertising network permissions
+Revenue sharing transparency
+manifest.json
+Progressive Web App configuration
+Mobile app-like experience settings
+Offline functionality specifications
+Push notification permissions
+App icon and theme configurations
+browserconfig.xml
+Windows tile configuration
+Microsoft Edge pinned site features
+Tile colors and images
+Jump list configurations
+Notification permissions
+opensearch.xml
+Search engine integration
+Site search functionality
+Search suggestions configuration
+Search result formatting
+Auto-discovery settings
+Technical Specifications
+Image Optimization Requirements
+Alt text for all images
+Proper file naming conventions
+Image sitemap with captions and titles
+Responsive image specifications
+WebP and modern format support
+Image compression guidelines
+Lazy loading implementation notes
+Structured Data Requirements
+Schema.org markup implementation
+Business information schema
+Vehicle product schema
+Review and rating schema
+Location and address schema
+Organization schema markup
+FAQ schema implementation
+Performance Optimization
+Page speed optimization notes
+Mobile-first indexing compliance
+Core Web Vitals optimization
+AMP (Accelerated Mobile Pages) if applicable
+CDN configuration recommendations
+Caching strategy documentation
+Compliance and Standards
+Google Search Console compliance
+Bing Webmaster Tools compatibility
+WCAG accessibility guidelines
+GDPR and privacy compliance notes
+Delaware state regulation compliance
+Automotive industry standards
+Quality Assurance Checklist
+XML validation for all XML files
+Syntax checking for all configuration files
+Cross-platform compatibility testing
+Mobile responsiveness verification
+Search engine validation tool checks
+Accessibility compliance verification
+Implementation Priority
+Critical (Implement First):
+sitemap.xml
+robots.txt
+manifest.json
+High Priority:
+llms.txt
+ai.txt
+seo.txt
+Medium Priority:
+All remaining .txt files
+browserconfig.xml
+opensearch.xml
+Ongoing Maintenance:
+Regular sitemap updates
+Keyword strategy refinement
+Performance monitoring
+Compliance checking
+Success Metrics
+Search engine indexing rate increase
+AI training data utilization
+Crawl error reduction
+Mobile usability improvements
+Local search visibility enhancement
+Voice search optimization results
+Additional Recommendations
+Regular file updates and maintenance schedule
+Monitoring and analytics implementation
+A/B testing for optimization effectiveness
+Competitor analysis and benchmarking
+Seasonal optimization adjustments
+Emerging technology adaptation planning
+

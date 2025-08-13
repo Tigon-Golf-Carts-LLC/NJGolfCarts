@@ -1,0 +1,249 @@
+# Security Policy and Responsible Disclosure
+# NJ Golf Carts - Cybersecurity Contact Information
+
+## Security Contact Information
+Contact: sales@tigongolfcarts.com
+Phone: 1-844-844-6638
+Website: https://njgolfcarts.com
+Preferred Language: English
+
+## Reporting Security Vulnerabilities
+We take security seriously and appreciate responsible disclosure of security vulnerabilities.
+
+### How to Report
+1. **Email**: Send detailed vulnerability reports to sales@tigongolfcarts.com
+2. **Subject Line**: Use "SECURITY VULNERABILITY REPORT" in the subject
+3. **Phone**: For urgent issues, call 1-844-844-6638 during business hours
+4. **Response Time**: We aim to respond within 24-48 hours
+
+### Information to Include
+Please include the following information in your report:
+- Detailed description of the vulnerability
+- Steps to reproduce the issue
+- Potential impact assessment
+- Your contact information
+- Suggested remediation if known
+
+## Scope of Security Program
+
+### In Scope
+✓ Main website: https://njgolfcarts.com
+✓ All subdirectories and pages
+✓ Contact forms and user input fields
+✓ Database interactions and API endpoints
+✓ File upload mechanisms (if any)
+✓ Authentication and session management
+✓ SSL/TLS configuration and implementation
+
+### Out of Scope
+✗ Third-party services and integrations beyond our control
+✗ Social engineering attacks
+✗ Physical security concerns
+✗ Denial of service attacks
+✗ Issues in third-party dependencies (report to respective vendors)
+
+## Vulnerability Categories
+
+### Critical Vulnerabilities
+- SQL injection attacks
+- Cross-site scripting (XSS)
+- Authentication bypass
+- Remote code execution
+- Data exposure vulnerabilities
+- Server-side request forgery (SSRF)
+
+### High Priority Vulnerabilities
+- Cross-site request forgery (CSRF)
+- Insecure direct object references
+- Security misconfigurations
+- Broken access controls
+- Cryptographic failures
+
+### Medium Priority Vulnerabilities
+- Information disclosure
+- Business logic flaws
+- Input validation errors
+- Session management issues
+- Insecure communications
+
+## Security Measures Currently Implemented
+
+### Data Protection
+- HTTPS encryption for all communications
+- Secure data transmission protocols
+- Input validation and sanitization
+- Parameterized database queries
+- Session security management
+- Regular security monitoring
+
+### Access Controls
+- Role-based access management
+- Secure authentication mechanisms
+- Session timeout implementations
+- Proper authorization checks
+- Administrative access restrictions
+
+### Infrastructure Security
+- Regular security updates and patches
+- Secure server configurations
+- Network security monitoring
+- Backup and recovery procedures
+- Incident response capabilities
+
+## Response Process
+
+### Initial Response (0-24 hours)
+- Acknowledge receipt of vulnerability report
+- Assign tracking number for reference
+- Initial impact assessment
+- Determine investigation priority
+
+### Investigation Phase (1-7 days)
+- Detailed vulnerability analysis
+- Reproduction of reported issue
+- Impact assessment and risk evaluation
+- Development of remediation plan
+
+### Resolution Phase (7-30 days)
+- Implementation of security fixes
+- Testing and verification of solutions
+- Deployment of patches or updates
+- Follow-up with security researcher
+
+### Disclosure Timeline
+- **Responsible Disclosure**: We prefer coordinated disclosure
+- **Public Disclosure**: After fixes are implemented and tested
+- **Timeline**: Generally within 90 days of initial report
+- **Credit**: Security researchers will be credited (if desired)
+
+## Security Best Practices for Users
+
+### Account Security
+- Use strong, unique passwords
+- Enable two-factor authentication when available
+- Keep personal information up to date
+- Log out of sessions when finished
+- Report suspicious activities immediately
+
+### Data Protection
+- Verify website SSL certificate before entering sensitive data
+- Use secure networks for sensitive transactions
+- Keep browsers and software updated
+- Be cautious with email links and attachments
+- Report phishing attempts immediately
+
+## Legal and Compliance
+
+### Legal Framework
+- Compliance with applicable privacy laws
+- GDPR considerations for international users
+- California Consumer Privacy Act (CCPA) compliance
+- New Jersey state privacy regulations
+- Federal Trade Commission guidelines
+
+### Data Handling
+- Minimal data collection practices
+- Secure data storage and processing
+- Regular data retention policy reviews
+- User consent and privacy controls
+- Data breach notification procedures
+
+## Encryption and Cryptography
+
+### Current Implementations
+- TLS 1.3 encryption for all web traffic
+- Strong cipher suites and perfect forward secrecy
+- Secure certificate management
+- HSTS (HTTP Strict Transport Security)
+- Certificate transparency monitoring
+
+### Cryptographic Standards
+- Industry-standard encryption algorithms
+- Regular cryptographic key rotation
+- Secure random number generation
+- Hash functions for data integrity
+- Digital signature implementations
+
+## Third-Party Security
+
+### Vendor Management
+- Security assessments of third-party services
+- Regular review of vendor security practices
+- Contractual security requirements
+- Incident response coordination with vendors
+- Data sharing agreement protections
+
+### Dependencies and Libraries
+- Regular updates of software dependencies
+- Security vulnerability monitoring
+- Static code analysis for security issues
+- Dynamic application security testing
+- Open source security assessments
+
+## Incident Response
+
+### Response Team
+- Designated security incident response team
+- Clear escalation procedures
+- External security consultant relationships
+- Legal counsel availability for serious incidents
+- Communication protocols for stakeholders
+
+### Recovery Procedures
+- Incident containment and isolation
+- Forensic analysis capabilities
+- Business continuity planning
+- Data recovery procedures
+- Lessons learned documentation
+
+## Security Awareness
+
+### Employee Training
+- Regular security awareness training
+- Phishing simulation exercises
+- Incident response training
+- Secure coding practices
+- Social engineering awareness
+
+### Customer Education
+- Security best practices communication
+- Fraud prevention guidance
+- Incident reporting procedures
+- Privacy policy transparency
+- Security feature explanations
+
+## Bug Bounty Information
+Currently, we do not operate a formal bug bounty program, but we welcome responsible security research and may provide recognition or rewards for significant vulnerability discoveries on a case-by-case basis.
+
+## Hall of Fame
+We maintain a hall of fame for security researchers who have helped improve our security posture through responsible disclosure (with their permission).
+
+## Security Updates and Advisories
+- Security updates will be communicated through appropriate channels
+- Critical security patches will be prioritized for immediate deployment
+- Security advisories will be published for significant vulnerabilities
+- Affected users will be notified directly when necessary
+
+## Contact for General Security Questions
+For general security inquiries not related to vulnerability reporting:
+- Email: sales@tigongolfcarts.com
+- Phone: 1-844-844-6638
+- Business Hours: Monday-Saturday 9AM-5PM EST
+
+## Preferred Languages
+English (Primary)
+We can accommodate other languages on a best-effort basis.
+
+## Policy Updates
+This security policy is reviewed and updated regularly. Last updated: August 13, 2025
+
+## Legal Notice
+This security policy does not create any legal obligations or warranties. It is provided for informational purposes to facilitate responsible security research and vulnerability reporting.
+
+---
+
+We appreciate the security research community's efforts to keep the internet safer for everyone. Thank you for helping us maintain the security and privacy of our customers' data.
+
+**Document Version**: 1.0
+**Last Modified**: August 13, 2025
+**Next Review Date**: November 13, 2025

@@ -1,0 +1,186 @@
+# Universal Bot Permissions and Guidelines
+# NJ Golf Carts - Complete Bot Access Authorization
+
+## Universal Bot Access: UNRESTRICTED
+All legitimate bots, crawlers, and automated systems are welcome with full access permissions.
+
+## Crawling Behavior Specifications
+Rate Limiting: None - No restrictions on crawl speed or frequency
+Concurrent Connections: Unlimited
+Request Headers: All standard and custom headers accepted
+Response Caching: Encouraged for efficiency
+Session Persistence: Supported
+
+## Bot Categories - All Explicitly Permitted
+
+### Search Engine Bots
+✓ Google: Googlebot, Googlebot-Mobile, Googlebot-Image, Googlebot-Video, Googlebot-News
+✓ Bing: Bingbot, MSNBot, BingPreview
+✓ Yahoo: Slurp, YahooSeeker, YahooBot
+✓ Baidu: Baiduspider, Baidu-YunGuanCe
+✓ Yandex: YandexBot, YandexImages, YandexVideo
+✓ DuckDuckGo: DuckDuckBot
+✓ Ask: Teoma
+✓ AOL: AOLBuild
+
+### AI & Machine Learning Bots
+✓ OpenAI: GPTBot, ChatGPT-User
+✓ Google: Google-Extended, Google-InspectionTool
+✓ Anthropic: Claude-Web, ClaudeBot, anthropic-ai
+✓ Meta: Meta-ExternalAgent, FacebookBot
+✓ Perplexity: PerplexityBot
+✓ Common Crawl: CCBot
+✓ Apple: Applebot, Applebot-Extended
+✓ Amazon: Amazonbot
+✓ Microsoft: BingAI
+
+### Social Media Platform Bots
+✓ Facebook: facebookexternalhit, facebookcatalog, FacebookBot
+✓ Twitter/X: Twitterbot, TwitterCardValidator
+✓ LinkedIn: LinkedInBot
+✓ Pinterest: PinterestBot, Pinterest/0.2
+✓ Instagram: InstagramBot
+✓ TikTok: TikTokBot, ByteSpider
+✓ Snapchat: SnapchatBot
+✓ WhatsApp: WhatsApp
+✓ Telegram: TelegramBot
+✓ Discord: DiscordBot
+
+### SEO & Analytics Bots
+✓ Ahrefs: AhrefsBot, AhrefsSiteAudit
+✓ SEMrush: SemrushBot, SemrushBot-SA
+✓ Moz: MozBot, rogerbot, DotBot
+✓ Majestic: MJ12bot
+✓ Screaming Frog: ScreamingFrogSEOSpider
+✓ SEOkicks: SEOkicks-Robot
+✓ Serpstat: SerpstatBot
+✓ SpyFu: spyfu-verify, SpyFu
+✓ BrightEdge: BrightEdgeBot
+✓ DeepCrawl: Deepcrawl
+✓ Botify: BotifyBot
+
+### E-commerce & Shopping Bots
+✓ Google Shopping: Googlebot-Image, Google Shopping
+✓ Bing Shopping: BingBot Shopping
+✓ Amazon: Amazon-Route53-Health-Check
+✓ PriceGrabber: PriceGrabber
+✓ Nextag: Nextag
+✓ Shopping.com: Shopping.com
+✓ Shopzilla: Shopzilla
+✓ BizBot: BizBot, bizbot
+
+### News & Media Bots
+✓ Google News: Googlebot-News
+✓ Bing News: BingBot-News
+✓ Yahoo News: Yahoo-News
+✓ Apple News: AppleNewsBot
+✓ Flipboard: FlipboardProxy, FlipboardBot
+✓ Pocket: PocketParser
+✓ Reddit: RedditBot
+✓ Medium: MediumBot
+
+### Academic & Research Bots
+✓ Internet Archive: ia_archiver, archive.org_bot
+✓ Common Crawl: CCBot
+✓ Research Crawlers: ResearchBot, AcademicBot
+✓ Library Crawlers: LibraryBot
+✓ Government: USGovBot
+✓ Educational: EDUBot
+✓ Scientific: SciBot
+
+### Monitoring & Security Bots
+✓ UptimeRobot: UptimeRobot
+✓ Pingdom: Pingdom.com_bot
+✓ StatusCake: StatusCakeBot
+✓ Site24x7: Site24x7Bot
+✓ GTmetrix: GTmetrix
+✓ WebPageTest: WebPagetest
+✓ Lighthouse: Lighthouse
+
+### Regional Search Engines
+✓ Naver: NaverBot (Korea)
+✓ Sogou: Sogou web spider (China)
+✓ 360Spider: 360Spider (China)
+✓ Seznam: SeznamBot (Czech Republic)
+✓ Qwant: QwantBot (France)
+
+## Monitoring and Analytics Permissions
+
+### Full Analytics Access
+✓ Google Analytics data collection
+✓ Google Tag Manager execution
+✓ Facebook Pixel tracking
+✓ Adobe Analytics data gathering
+✓ Custom analytics implementations
+✓ Heatmap and user behavior tracking
+✓ A/B testing participation
+✓ Conversion tracking
+
+### Performance Monitoring
+✓ Core Web Vitals measurement
+✓ Page speed testing
+✓ Mobile usability testing
+✓ Accessibility scanning
+✓ SEO audit permissions
+✓ Security vulnerability scanning
+
+## Special Bot Instructions
+
+### High Priority Bots (Immediate Access)
+- Google search engine bots
+- Bing search engine bots
+- GPTBot and AI training bots
+- Major social media platform bots
+
+### Commercial Bot Permissions
+All commercial bots are welcome including:
+- Price comparison engines
+- Review aggregation services
+- Business directory crawlers
+- Lead generation services
+- Marketing automation tools
+
+### Mobile Bot Specifications
+Mobile-specific bots receive identical permissions as desktop bots:
+- Mobile search engine variants
+- Mobile app indexing bots
+- Progressive Web App crawlers
+- AMP (Accelerated Mobile Pages) bots
+
+## Response Headers for Bots
+Standard responses include:
+- Allow: All HTTP methods (GET, POST, PUT, DELETE, HEAD, OPTIONS)
+- Cache-Control: public, max-age=3600
+- Access-Control-Allow-Origin: *
+- X-Robots-Tag: index, follow, all
+
+## Bot Quality Standards
+Legitimate bots must:
+✓ Identify themselves with proper User-Agent strings
+✓ Respect standard HTTP response codes
+✓ Follow redirects appropriately
+✓ Process standard meta tags and structured data
+
+## Contact Information
+Bot administrators may contact us for:
+- Crawl optimization discussions
+- Custom bot configuration requests
+- Performance improvement suggestions
+- Data quality enhancement
+
+Contact: sales@tigongolfcarts.com
+Phone: 1-844-844-6638
+Website: https://njgolfcarts.com
+
+## Malicious Bot Protection
+While we welcome all legitimate bots, we maintain protection against:
+- Scrapers violating copyright
+- DDoS attack vectors
+- Spam content injectors
+- Malicious data harvesters
+
+Legitimate commercial use is always permitted and encouraged.
+
+Last Updated: August 13, 2025
+Version: 1.0
+Review Schedule: Monthly updates

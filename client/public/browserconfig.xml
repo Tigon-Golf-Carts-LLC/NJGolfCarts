@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="utf-8"?>
+<browserconfig>
+  <msapplication>
+    <tile>
+      <square70x70logo src="/favicon.png"/>
+      <square150x150logo src="/nj-golf-carts-logo.png"/>
+      <square310x310logo src="/nj-golf-carts-showroom.jpg"/>
+      <wide310x150logo src="/D6-XT6-4wd-color-PORTIMAO-BLUE.png"/>
+      <TileColor>#1a365d</TileColor>
+    </tile>
+    <badge>
+      <polling-uri src="/api/notifications/badge"/>
+      <frequency>30</frequency>
+    </badge>
+    <notification>
+      <polling-uri src="/api/notifications/feed"/>
+      <frequency>30</frequency>
+      <cycle>1</cycle>
+    </notification>
+    <task>
+      <name>View Inventory</name>
+      <url>/inventory</url>
+      <windowState>normal</windowState>
+      <parametersToLoad>
+        <parameter name="source" value="taskbar"/>
+      </parametersToLoad>
+    </task>
+    <task>
+      <name>Golf Cart Rentals</name>
+      <url>/rentals</url>
+      <windowState>normal</windowState>
+      <parametersToLoad>
+        <parameter name="source" value="taskbar"/>
+      </parametersToLoad>
+    </task>
+    <task>
+      <name>Service Center</name>
+      <url>/services</url>
+      <windowState>normal</windowState>
+      <parametersToLoad>
+        <parameter name="source" value="taskbar"/>
+      </parametersToLoad>
+    </task>
+    <task>
+      <name>Contact Us</name>
+      <url>/contact</url>
+      <windowState>normal</windowState>
+      <parametersToLoad>
+        <parameter name="source" value="taskbar"/>
+        <parameter name="action" value="quick_contact"/>
+      </parametersToLoad>
+    </task>
+  </msapplication>
+  
+  <!-- Windows 10/11 Specific Features -->
+  <msapplication>
+    <allowDomainApiCalls>true</allowDomainApiCalls>
+    <allowDomainMetaTags>true</allowDomainMetaTags>
+    <config src="/browserconfig.xml"/>
+    <starturl>/</starturl>
+    <square70x70logo src="/favicon.png"/>
+    <square150x150logo src="/nj-golf-carts-logo.png"/>
+    <wide310x150logo src="/D6-XT6-4wd-color-PORTIMAO-BLUE.png"/>
+    <square310x310logo src="/nj-golf-carts-showroom.jpg"/>
+    <tilecolor>#1a365d</tilecolor>
+    <navbutton-color>#1a365d</navbutton-color>
+  </msapplication>
+
+  <!-- Edge Pinned Sites -->
+  <pinned-sites>
+    <site>
+      <name>NJ Golf Carts</name>
+      <url>https://njgolfcarts.com</url>
+      <tooltip>New Jersey's Premier Golf Cart Dealership</tooltip>
+      <starturl>https://njgolfcarts.com</starturl>
+      <navbutton-color>#1a365d</navbutton-color>
+      <window-color>#ffffff</window-color>
+      <application-name>NJ Golf Carts</application-name>
+    </site>
+  </pinned-sites>
+
+  <!-- Jump List Tasks -->
+  <jumplists>
+    <jumplist>
+      <task>
+        <name>Browse Golf Carts</name>
+        <action-uri>/inventory</action-uri>
+        <icon-uri>/njgolfcarts-logo.svg</icon-uri>
+        <window-type>tab</window-type>
+      </task>
+      <task>
+        <name>Rent Golf Cart</name>
+        <action-uri>/rentals</action-uri>
+        <icon-uri>/njgolfcarts-logo.svg</icon-uri>
+        <window-type>tab</window-type>
+      </task>
+      <task>
+        <name>Schedule Service</name>
+        <action-uri>/services</action-uri>
+        <icon-uri>/njgolfcarts-logo.svg</icon-uri>
+        <window-type>tab</window-type>
+      </task>
+      <task>
+        <name>Get Quote</name>
+        <action-uri>/contact</action-uri>
+        <icon-uri>/njgolfcarts-logo.svg</icon-uri>
+        <window-type>tab</window-type>
+      </task>
+    </jumplist>
+  </jumplists>
+
+  <!-- Live Tiles -->
+  <live-tiles>
+    <tile>
+      <tileTemplate>TileSquare150x150Text04</tileTemplate>
+      <text id="1">NJ Golf Carts</text>
+      <text id="2">New Inventory Available</text>
+    </tile>
+    <tile>
+      <tileTemplate>TileWide310x150Text03</tileTemplate>
+      <text id="1">NJ Golf Carts - New Jersey's Premier Dealership</text>
+      <text id="2">Evolution • Denago • SWIFT EV • ICON</text>
+    </tile>
+    <tile>
+      <tileTemplate>TileSquare310x310Text09</tileTemplate>
+      <text id="1">NJ Golf Carts</text>
+      <text id="2">Sales • Service • Rentals</text>
+      <text id="3">All 21 NJ Counties</text>
+      <text id="4">1-844-844-6638</text>
+    </tile>
+  </live-tiles>
+
+  <!-- Notification Queue -->
+  <notification>
+    <visual>
+      <binding template="ToastText02">
+        <text id="1">New Golf Carts Available</text>
+        <text id="2">Check out our latest Evolution and Denago models</text>
+      </binding>
+    </visual>
+    <actions>
+      <action activationType="foreground" content="View Inventory" arguments="/inventory"/>
+      <action activationType="foreground" content="Get Quote" arguments="/contact"/>
+    </actions>
+  </notification>
+
+  <!-- Cortana Integration -->
+  <cortana>
+    <voice-command>
+      <command-set xml:lang="en-us">
+        <command-prefix>NJ Golf Carts</command-prefix>
+        <example>NJ Golf Carts show inventory</example>
+        <command>
+          <listenFor>show inventory</listenFor>
+          <listenFor>view golf carts</listenFor>
+          <listenFor>browse models</listenFor>
+          <feedback>Showing NJ Golf Carts inventory</feedback>
+          <navigate target="/inventory"/>
+        </command>
+        <command>
+          <listenFor>rental information</listenFor>
+          <listenFor>rent golf cart</listenFor>
+          <listenFor>rental prices</listenFor>
+          <feedback>Opening golf cart rental information</feedback>
+          <navigate target="/rentals"/>
+        </command>
+        <command>
+          <listenFor>contact information</listenFor>
+          <listenFor>call dealership</listenFor>
+          <listenFor>get quote</listenFor>
+          <feedback>Opening contact page</feedback>
+          <navigate target="/contact"/>
+        </command>
+        <command>
+          <listenFor>service center</listenFor>
+          <listenFor>maintenance</listenFor>
+          <listenFor>repair service</listenFor>
+          <feedback>Opening service center information</feedback>
+          <navigate target="/services"/>
+        </command>
+      </command-set>
+    </voice-command>
+  </cortana>
+
+  <!-- Windows Timeline -->
+  <timeline>
+    <activity>
+      <displayText>Browsing NJ Golf Carts</displayText>
+      <description>Viewing golf cart inventory and services</description>
+      <backgroundcolor>#1a365d</backgroundcolor>
+      <activationUrl>https://njgolfcarts.com</activationUrl>
+    </activity>
+  </timeline>
+
+  <!-- Microsoft Store Integration -->
+  <store-integration>
+    <app-id>9NBLGGH4QGHW</app-id>
+    <campaign-id>njgolfcarts-web</campaign-id>
+    <publisher-id>CN=NJ Golf Carts</publisher-id>
+  </store-integration>
+
+  <!-- Accessibility Features -->
+  <accessibility>
+    <high-contrast-support>true</high-contrast-support>
+    <keyboard-navigation>true</keyboard-navigation>
+    <screen-reader-support>true</screen-reader-support>
+    <narrator-support>true</narrator-support>
+  </accessibility>
+
+  <!-- Performance Optimizations -->
+  <performance>
+    <preload-pages>
+      <page>/inventory</page>
+      <page>/rentals</page>
+      <page>/services</page>
+      <page>/contact</page>
+    </preload-pages>
+    <cache-policies>
+      <static-resources>30d</static-resources>
+      <api-responses>1h</api-responses>
+      <images>7d</images>
+    </cache-policies>
+  </performance>
+
+  <!-- Security Settings -->
+  <security>
+    <content-security-policy>
+      default-src 'self';
+      script-src 'self' 'unsafe-inline';
+      style-src 'self' 'unsafe-inline';
+      img-src 'self' data: https:;
+      font-src 'self';
+      connect-src 'self' wss:;
+    </content-security-policy>
+    <strict-transport-security>max-age=31536000; includeSubDomains</strict-transport-security>
+  </security>
+
+</browserconfig>
