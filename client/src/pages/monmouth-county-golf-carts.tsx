@@ -7,13 +7,14 @@ import SEOHead from "@/components/seo-head";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Phone, MapPin, Clock, Award, Users, DollarSign, Leaf, ArrowRight, Calendar } from "lucide-react";
+import type { GolfCart } from "@shared/schema";
 
 export default function MonmouthCountyGolfCarts() {
   useEffect(() => {
     window.scrollTo(0, 0);
   }, []);
 
-  const { data: featuredCarts } = useQuery({
+  const { data: featuredCarts } = useQuery<GolfCart[]>({
     queryKey: ['/api/golf-carts/featured'],
   });
 
