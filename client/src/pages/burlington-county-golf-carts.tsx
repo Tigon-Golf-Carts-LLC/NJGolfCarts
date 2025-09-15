@@ -218,12 +218,12 @@ export default function BurlingtonCountyGolfCarts() {
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button size="lg" asChild className="bg-green-600 hover:bg-green-700">
               <Link href="/contact">Get Started</Link>
+            </Button>
             <Button size="lg" asChild className="bg-accent hover:bg-accent/90">
               <Link href="/rentals/burlington-county-golf-cart-rentals">
                 <Calendar className="mr-2 h-5 w-5" />
                 Golf Cart Rentals
               </Link>
-            </Button>
             </Button>
             <Button size="lg" variant="outline" asChild className="bg-white text-blue-900 hover:bg-blue-100 border-2 border-white">
               <a href="tel:1-844-844-6638">
