@@ -53,8 +53,9 @@ export default function MiddlesexCountyGolfCarts() {
   return (
     <div>
       <SEOHead
-        title="Middlesex County Golf Carts - New Jersey's Premier Golf Cart Dealership"
-        description="Discover premium golf carts in Middlesex County, NJ. Evolution & Denago electric golf carts with expert service, financing, and rentals. Serving all of Middlesex County."
+        title="Middlesex County Golf Carts"
+        pageType="county"
+        location="Middlesex County"
         keywords="Middlesex County golf carts, golf carts Middlesex County NJ, electric golf carts Middlesex County, golf cart dealer Middlesex County"
       />
       <Navigation />

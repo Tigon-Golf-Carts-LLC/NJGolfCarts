@@ -53,8 +53,9 @@ export default function MorrisCountyGolfCarts() {
   return (
     <div>
       <SEOHead
-        title="Morris County Golf Carts - New Jersey's Premier Golf Cart Dealership"
-        description="Discover premium golf carts in Morris County, NJ. Evolution & Denago electric golf carts with expert service, financing, and rentals. Serving all of Morris County."
+        title="Morris County Golf Carts"
+        pageType="county"
+        location="Morris County"
         keywords="Morris County golf carts, golf carts Morris County NJ, electric golf carts Morris County, golf cart dealer Morris County"
       />
       <Navigation />

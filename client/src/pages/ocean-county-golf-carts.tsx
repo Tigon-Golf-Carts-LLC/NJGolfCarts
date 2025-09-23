@@ -53,8 +53,9 @@ export default function OceanCountyGolfCarts() {
   return (
     <div>
       <SEOHead
-        title="Ocean County Golf Carts - New Jersey's Premier Golf Cart Dealership"
-        description="Discover premium golf carts in Ocean County, NJ. Evolution & Denago electric golf carts with expert service, financing, and rentals. Serving all of Ocean County."
+        title="Ocean County Golf Carts"
+        pageType="county"
+        location="Ocean County"
         keywords="Ocean County golf carts, golf carts Ocean County NJ, electric golf carts Ocean County, golf cart dealer Ocean County"
       />
       <Navigation />

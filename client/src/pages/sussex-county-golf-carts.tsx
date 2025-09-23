@@ -53,8 +53,9 @@ export default function SussexCountyGolfCarts() {
   return (
     <div>
       <SEOHead
-        title="Sussex County Golf Carts - New Jersey's Premier Golf Cart Dealership"
-        description="Discover premium golf carts in Sussex County, NJ. Evolution & Denago electric golf carts with expert service, financing, and rentals. Serving all of Sussex County."
+        title="Sussex County Golf Carts"
+        pageType="county"
+        location="Sussex County"
         keywords="Sussex County golf carts, golf carts Sussex County NJ, electric golf carts Sussex County, golf cart dealer Sussex County"
       />
       <Navigation />

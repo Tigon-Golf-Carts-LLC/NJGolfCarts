@@ -53,8 +53,9 @@ export default function BergenCountyGolfCarts() {
   return (
     <div>
       <SEOHead
-        title="Bergen County Golf Carts - New Jersey's Premier Golf Cart Dealership"
-        description="Discover premium golf carts in Bergen County, NJ. Evolution & Denago electric golf carts with expert service, financing, and rentals. Serving all of Bergen County."
+        title="Bergen County Golf Carts"
+        pageType="county"
+        location="Bergen County"
         keywords="Bergen County golf carts, golf carts Bergen County NJ, electric golf carts Bergen County, golf cart dealer Bergen County"
       />
       <Navigation />

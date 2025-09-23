@@ -13,9 +13,6 @@ import type { GolfCart } from "@shared/schema";
 export default function Inventory() {
   const [category, setCategory] = useState<string>("");
 
-  useEffect(() => {
-    document.title = "Golf Cart Inventory - NJ Golf Carts";
-  }, []);
 
   const { data: carts, isLoading } = useQuery<GolfCart[]>({
     queryKey: ["/api/golf-carts", category],
@@ -50,8 +47,8 @@ export default function Inventory() {
   return (
     <div>
       <SEOHead
-        title="Golf Cart Inventory - New Electric Golf Carts | NJ Golf Carts"
-        description="Browse our complete inventory of new electric golf carts from Evolution and Denago. Premium quality golf carts with expert service in New Jersey."
+        title="Golf Cart Inventory"
+        pageType="inventory"
         keywords="golf cart inventory, new golf carts, electric golf carts, Evolution, Denago, New Jersey"
       />
       <Navigation />

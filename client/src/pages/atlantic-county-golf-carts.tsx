@@ -53,8 +53,9 @@ export default function AtlanticCountyGolfCarts() {
   return (
     <div>
       <SEOHead
-        title="Atlantic County Golf Carts - New Jersey's Premier Golf Cart Dealership"
-        description="Discover premium golf carts in Atlantic County, NJ. Evolution & Denago electric golf carts with expert service, financing, and rentals. Serving all of Atlantic County."
+        title="Atlantic County Golf Carts"
+        pageType="county"
+        location="Atlantic County"
         keywords="Atlantic County golf carts, golf carts Atlantic County NJ, electric golf carts Atlantic County, golf cart dealer Atlantic County"
       />
       <Navigation />

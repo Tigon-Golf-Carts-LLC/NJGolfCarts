@@ -53,8 +53,9 @@ export default function HunterdonCountyGolfCarts() {
   return (
     <div>
       <SEOHead
-        title="Hunterdon County Golf Carts - New Jersey's Premier Golf Cart Dealership"
-        description="Discover premium golf carts in Hunterdon County, NJ. Evolution & Denago electric golf carts with expert service, financing, and rentals. Serving all of Hunterdon County."
+        title="Hunterdon County Golf Carts"
+        pageType="county"
+        location="Hunterdon County"
         keywords="Hunterdon County golf carts, golf carts Hunterdon County NJ, electric golf carts Hunterdon County, golf cart dealer Hunterdon County"
       />
       <Navigation />

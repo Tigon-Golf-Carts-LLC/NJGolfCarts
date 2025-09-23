@@ -53,8 +53,9 @@ export default function BurlingtonCountyGolfCarts() {
   return (
     <div>
       <SEOHead
-        title="Burlington County Golf Carts - New Jersey's Premier Golf Cart Dealership"
-        description="Discover premium golf carts in Burlington County, NJ. Evolution & Denago electric golf carts with expert service, financing, and rentals. Serving all of Burlington County."
+        title="Burlington County Golf Carts"
+        pageType="county"
+        location="Burlington County"
         keywords="Burlington County golf carts, golf carts Burlington County NJ, electric golf carts Burlington County, golf cart dealer Burlington County"
       />
       <Navigation />

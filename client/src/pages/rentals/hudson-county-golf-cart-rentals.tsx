@@ -148,8 +148,10 @@ export default function HudsonCountyGolfCartRentals() {
   return (
     <div className="min-h-screen bg-gray-50">
       <SEOHead
-        title="Hudson County Golf Cart Rentals - Daily, Weekly & Monthly | NJ Golf Carts"
-        description="Rent golf carts in Hudson County, New Jersey with flexible daily, weekly, and monthly plans. 4-seater, 6-seater, and utility carts available. Street legal with seat belts included."
+        title="Hudson County Golf Cart Rentals"
+        pageType="rentals"
+        location="Hudson County"
+        keywords="Hudson County golf cart rentals, daily rentals, weekly rentals, monthly rentals, New Jersey"
       />
       <Navigation />
       

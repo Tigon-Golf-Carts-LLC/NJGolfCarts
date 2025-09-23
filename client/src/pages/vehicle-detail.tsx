@@ -191,12 +191,10 @@ export default function VehicleDetail() {
   return (
     <div className="min-h-screen">
       <SEOHead
-        title={`${golfCart.title} - Electric Golf Cart | NJ Golf Carts`}
-        description={`${golfCart.title} - ${golfCart.description} Starting at $${golfCart.price.toLocaleString()}. Premium electric golf cart with authentic specifications and expert service in New Jersey.`}
+        title={golfCart.title}
+        pageType="vehicle"
+        vehicleData={golfCart}
         keywords={`${golfCart.title}, electric golf cart, New Jersey, ${isEvolution ? 'EVOLUTION' : 'DENAGO'}, golf cart sales`}
-        vehicleImage={golfCart.image}
-        ogTitle={`${golfCart.title} - Electric Golf Cart for Sale`}
-        ogDescription={`${golfCart.title} starting at $${golfCart.price.toLocaleString()}. ${golfCart.description} Contact NJ Golf Carts for pricing and availability.`}
       />
       <Navigation />
       

@@ -8,9 +8,6 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { CheckCircle, DollarSign, CreditCard, FileText } from "lucide-react";
 
 export default function Financing() {
-  useEffect(() => {
-    document.title = "Golf Cart Financing - NJ Golf Carts";
-  }, []);
 
   const benefits = [
     {
@@ -41,8 +38,8 @@ export default function Financing() {
   return (
     <div>
       <SEOHead
-        title="Golf Cart Financing - 0% APR Available | NJ Golf Carts"
-        description="Flexible golf cart financing with 0% APR on qualified purchases. Quick approval process and terms up to 60 months. Get pre-approved today."
+        title="Golf Cart Financing"
+        pageType="financing"
         keywords="golf cart financing, 0% APR, flexible terms, New Jersey, pre-approved"
       />
       <Navigation />

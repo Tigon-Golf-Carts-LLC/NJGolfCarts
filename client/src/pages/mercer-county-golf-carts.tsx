@@ -53,8 +53,9 @@ export default function MercerCountyGolfCarts() {
   return (
     <div>
       <SEOHead
-        title="Mercer County Golf Carts - New Jersey's Premier Golf Cart Dealership"
-        description="Discover premium golf carts in Mercer County, NJ. Evolution & Denago electric golf carts with expert service, financing, and rentals. Serving all of Mercer County."
+        title="Mercer County Golf Carts"
+        pageType="county"
+        location="Mercer County"
         keywords="Mercer County golf carts, golf carts Mercer County NJ, electric golf carts Mercer County, golf cart dealer Mercer County"
       />
       <Navigation />

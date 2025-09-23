@@ -6,8 +6,9 @@ export default function PrivacyPolicy() {
   return (
     <div className="min-h-screen bg-gray-50">
       <SEOHead
-        title="Privacy Policy | NJ Golf Carts"
-        description="Read NJ Golf Carts privacy policy to understand how we collect, use, and protect your personal information."
+        title="Privacy Policy"
+        pageType="policy"
+        keywords="privacy policy, data protection, personal information, NJ Golf Carts privacy"
       />
       <Navigation />
       

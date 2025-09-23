@@ -53,8 +53,9 @@ export default function WarrenCountyGolfCarts() {
   return (
     <div>
       <SEOHead
-        title="Warren County Golf Carts - New Jersey's Premier Golf Cart Dealership"
-        description="Discover premium golf carts in Warren County, NJ. Evolution & Denago electric golf carts with expert service, financing, and rentals. Serving all of Warren County."
+        title="Warren County Golf Carts"
+        pageType="county"
+        location="Warren County"
         keywords="Warren County golf carts, golf carts Warren County NJ, electric golf carts Warren County, golf cart dealer Warren County"
       />
       <Navigation />

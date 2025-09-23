@@ -53,8 +53,9 @@ export default function SalemCountyGolfCarts() {
   return (
     <div>
       <SEOHead
-        title="Salem County Golf Carts - New Jersey's Premier Golf Cart Dealership"
-        description="Discover premium golf carts in Salem County, NJ. Evolution & Denago electric golf carts with expert service, financing, and rentals. Serving all of Salem County."
+        title="Salem County Golf Carts"
+        pageType="county"
+        location="Salem County"
         keywords="Salem County golf carts, golf carts Salem County NJ, electric golf carts Salem County, golf cart dealer Salem County"
       />
       <Navigation />

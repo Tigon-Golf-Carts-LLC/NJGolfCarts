@@ -53,8 +53,9 @@ export default function HudsonCountyGolfCarts() {
   return (
     <div>
       <SEOHead
-        title="Hudson County Golf Carts - New Jersey's Premier Golf Cart Dealership"
-        description="Discover premium golf carts in Hudson County, NJ. Evolution & Denago electric golf carts with expert service, financing, and rentals. Serving all of Hudson County."
+        title="Hudson County Golf Carts"
+        pageType="county"
+        location="Hudson County"
         keywords="Hudson County golf carts, golf carts Hudson County NJ, electric golf carts Hudson County, golf cart dealer Hudson County"
       />
       <Navigation />

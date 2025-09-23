@@ -53,8 +53,9 @@ export default function GloucesterCountyGolfCarts() {
   return (
     <div>
       <SEOHead
-        title="Gloucester County Golf Carts - New Jersey's Premier Golf Cart Dealership"
-        description="Discover premium golf carts in Gloucester County, NJ. Evolution & Denago electric golf carts with expert service, financing, and rentals. Serving all of Gloucester County."
+        title="Gloucester County Golf Carts"
+        pageType="county"
+        location="Gloucester County"
         keywords="Gloucester County golf carts, golf carts Gloucester County NJ, electric golf carts Gloucester County, golf cart dealer Gloucester County"
       />
       <Navigation />

@@ -53,8 +53,9 @@ export default function CapeMayCountyGolfCarts() {
   return (
     <div>
       <SEOHead
-        title="Cape May County Golf Carts - New Jersey's Premier Golf Cart Dealership"
-        description="Discover premium golf carts in Cape May County, NJ. Evolution & Denago electric golf carts with expert service, financing, and rentals. Serving all of Cape May County."
+        title="Cape May County Golf Carts"
+        pageType="county"
+        location="Cape May County"
         keywords="Cape May County golf carts, golf carts Cape May County NJ, electric golf carts Cape May County, golf cart dealer Cape May County"
       />
       <Navigation />

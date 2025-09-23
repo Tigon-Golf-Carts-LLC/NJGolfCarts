@@ -53,8 +53,9 @@ export default function PassaicCountyGolfCarts() {
   return (
     <div>
       <SEOHead
-        title="Passaic County Golf Carts - New Jersey's Premier Golf Cart Dealership"
-        description="Discover premium golf carts in Passaic County, NJ. Evolution & Denago electric golf carts with expert service, financing, and rentals. Serving all of Passaic County."
+        title="Passaic County Golf Carts"
+        pageType="county"
+        location="Passaic County"
         keywords="Passaic County golf carts, golf carts Passaic County NJ, electric golf carts Passaic County, golf cart dealer Passaic County"
       />
       <Navigation />

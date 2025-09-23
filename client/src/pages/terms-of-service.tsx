@@ -6,8 +6,9 @@ export default function TermsOfService() {
   return (
     <div className="min-h-screen bg-gray-50">
       <SEOHead
-        title="Terms of Service | NJ Golf Carts"
-        description="Read NJ Golf Carts terms of service to understand the conditions for using our website and services."
+        title="Terms of Service"
+        pageType="terms"
+        keywords="terms of service, terms and conditions, service agreement, legal terms, NJ Golf Carts"
       />
       <Navigation />
       

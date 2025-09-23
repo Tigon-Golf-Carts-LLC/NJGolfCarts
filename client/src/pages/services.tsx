@@ -7,9 +7,6 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { ShoppingCart, Wrench, Palette, Settings, Phone, ArrowRight } from "lucide-react";
 
 export default function Services() {
-  useEffect(() => {
-    document.title = "Golf Cart Services - NJ Golf Carts";
-  }, []);
 
   const services = [
     {
@@ -65,8 +62,8 @@ export default function Services() {
   return (
     <div>
       <SEOHead
-        title="Golf Cart Services - Sales, Repair & Accessories | NJ Golf Carts"
-        description="Professional golf cart services in New Jersey including sales, repairs, accessories, and custom modifications. Expert technicians and quality parts."
+        title="Our Services"
+        pageType="services"
         keywords="golf cart service, golf cart repair, golf cart accessories, New Jersey, professional service"
       />
       <Navigation />

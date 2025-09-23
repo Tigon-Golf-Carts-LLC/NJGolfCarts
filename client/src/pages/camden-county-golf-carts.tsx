@@ -53,8 +53,9 @@ export default function CamdenCountyGolfCarts() {
   return (
     <div>
       <SEOHead
-        title="Camden County Golf Carts - New Jersey's Premier Golf Cart Dealership"
-        description="Discover premium golf carts in Camden County, NJ. Evolution & Denago electric golf carts with expert service, financing, and rentals. Serving all of Camden County."
+        title="Camden County Golf Carts"
+        pageType="county"
+        location="Camden County"
         keywords="Camden County golf carts, golf carts Camden County NJ, electric golf carts Camden County, golf cart dealer Camden County"
       />
       <Navigation />

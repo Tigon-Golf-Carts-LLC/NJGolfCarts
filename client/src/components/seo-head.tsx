@@ -15,9 +15,10 @@ interface SEOHeadProps {
   pageType?: 'home' | 'inventory' | 'services' | 'about' | 'contact' | 'financing' | 'rentals' | 'county' | 'vehicle' | 'policy' | 'terms' | 'not-found';
   location?: string;
   autoGenerateFromH1?: boolean;
+  vehicleData?: any;
 }
 
-const generateBenefitDescription = (title: string, pageType?: string, location?: string): string => {
+const generateBenefitDescription = (title: string, pageType?: string, location?: string, vehicleData?: any): string => {
   const baseTitle = title.replace(/\s*-.*$/, '').trim();
   
   const benefits: Record<string, string> = {
@@ -39,6 +40,10 @@ const generateBenefitDescription = (title: string, pageType?: string, location?:
   
   if (location && pageType === 'county') {
     benefit = benefit.replace('your area', location);
+  }
+  
+  if (pageType === 'vehicle' && vehicleData) {
+    benefit = `${vehicleData.title} starting at $${vehicleData.price?.toLocaleString() || 'competitive pricing'} - premium electric golf cart with authentic specifications and expert service`;
   }
   
   return `${benefit}. Call 1-844-844-6638.`;
@@ -80,7 +85,8 @@ export default function SEOHead({
   heroImage,
   pageType = 'home',
   location,
-  autoGenerateFromH1 = false
+  autoGenerateFromH1 = false,
+  vehicleData
 }: SEOHeadProps) {
   
   useEffect(() => {
@@ -112,7 +118,7 @@ export default function SEOHead({
     
     // Set defaults for title and description
     const resolvedTitle = finalTitle || "NJ Golf Carts - Premium Golf Cart Dealership";
-    const resolvedDescription = description || generateBenefitDescription(resolvedTitle, pageType, location);
+    const resolvedDescription = description || generateBenefitDescription(resolvedTitle, pageType, location, vehicleData);
     
     // Update document title
     document.title = resolvedTitle;

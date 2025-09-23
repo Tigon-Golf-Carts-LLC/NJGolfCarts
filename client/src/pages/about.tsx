@@ -8,9 +8,6 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Award, Users, MapPin, Clock, ArrowRight } from "lucide-react";
 
 export default function About() {
-  useEffect(() => {
-    document.title = "About Us - NJ Golf Carts";
-  }, []);
 
   const stats = [
     { number: "500+", label: "Happy Customers", icon: Users },
@@ -41,8 +38,9 @@ export default function About() {
   return (
     <div>
       <SEOHead
-        title="About NJ Golf Carts - New Jersey's Premier Golf Cart Dealership"
-        description="Learn about NJ Golf Carts, New Jersey's trusted golf cart dealership with 15+ years of experience, 500+ happy customers, and exceptional service."
+        title="About NJ Golf Carts"
+        pageType="about"
+        heroImage="/nj-golf-carts-showroom.jpg"
         keywords="about NJ Golf Carts, golf cart dealership, New Jersey, experience, quality service"
       />
       <Navigation />

@@ -53,8 +53,9 @@ export default function CumberlandCountyGolfCarts() {
   return (
     <div>
       <SEOHead
-        title="Cumberland County Golf Carts - New Jersey's Premier Golf Cart Dealership"
-        description="Discover premium golf carts in Cumberland County, NJ. Evolution & Denago electric golf carts with expert service, financing, and rentals. Serving all of Cumberland County."
+        title="Cumberland County Golf Carts"
+        pageType="county"
+        location="Cumberland County"
         keywords="Cumberland County golf carts, golf carts Cumberland County NJ, electric golf carts Cumberland County, golf cart dealer Cumberland County"
       />
       <Navigation />

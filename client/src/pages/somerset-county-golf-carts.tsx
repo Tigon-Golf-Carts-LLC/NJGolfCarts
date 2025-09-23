@@ -53,8 +53,9 @@ export default function SomersetCountyGolfCarts() {
   return (
     <div>
       <SEOHead
-        title="Somerset County Golf Carts - New Jersey's Premier Golf Cart Dealership"
-        description="Discover premium golf carts in Somerset County, NJ. Evolution & Denago electric golf carts with expert service, financing, and rentals. Serving all of Somerset County."
+        title="Somerset County Golf Carts"
+        pageType="county"
+        location="Somerset County"
         keywords="Somerset County golf carts, golf carts Somerset County NJ, electric golf carts Somerset County, golf cart dealer Somerset County"
       />
       <Navigation />

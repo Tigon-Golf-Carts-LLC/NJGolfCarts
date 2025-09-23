@@ -148,8 +148,10 @@ export default function UnionCountyGolfCartRentals() {
   return (
     <div className="min-h-screen bg-gray-50">
       <SEOHead
-        title="Union County Golf Cart Rentals - Daily, Weekly & Monthly | NJ Golf Carts"
-        description="Rent golf carts in Union County, New Jersey with flexible daily, weekly, and monthly plans. 4-seater, 6-seater, and utility carts available. Street legal with seat belts included."
+        title="Union County Golf Cart Rentals"
+        pageType="rentals"
+        location="Union County"
+        keywords="Union County golf cart rentals, daily rentals, weekly rentals, monthly rentals, New Jersey"
       />
       <Navigation />
       

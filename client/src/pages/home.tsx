@@ -20,7 +20,12 @@ export default function Home() {
 
   return (
     <div className="min-h-screen">
-      <SEOHead />
+      <SEOHead
+        title="New Jersey's Premier Golf Cart Dealerships"
+        pageType="home"
+        heroImage="/D6-XT6-4wd-color-PORTIMAO-BLUE.png"
+        keywords="golf cart dealership, New Jersey, electric golf carts, Evolution, Denago, golf cart sales, golf cart service, NJ golf carts"
+      />
       <Navigation />
       
       {/* Hero Section */}

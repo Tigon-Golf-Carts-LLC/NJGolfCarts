@@ -53,8 +53,9 @@ export default function MonmouthCountyGolfCarts() {
   return (
     <div>
       <SEOHead
-        title="Monmouth County Golf Carts - New Jersey's Premier Golf Cart Dealership"
-        description="Discover premium golf carts in Monmouth County, NJ. Evolution & Denago electric golf carts with expert service, financing, and rentals. Serving all of Monmouth County."
+        title="Monmouth County Golf Carts"
+        pageType="county"
+        location="Monmouth County"
         keywords="Monmouth County golf carts, golf carts Monmouth County NJ, electric golf carts Monmouth County, golf cart dealer Monmouth County"
       />
       <Navigation />

@@ -53,8 +53,9 @@ export default function EssexCountyGolfCarts() {
   return (
     <div>
       <SEOHead
-        title="Essex County Golf Carts - New Jersey's Premier Golf Cart Dealership"
-        description="Discover premium golf carts in Essex County, NJ. Evolution & Denago electric golf carts with expert service, financing, and rentals. Serving all of Essex County."
+        title="Essex County Golf Carts"
+        pageType="county"
+        location="Essex County"
         keywords="Essex County golf carts, golf carts Essex County NJ, electric golf carts Essex County, golf cart dealer Essex County"
       />
       <Navigation />

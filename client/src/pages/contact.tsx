@@ -7,9 +7,6 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { MapPin, Phone, Mail, Clock, Car, Wrench, DollarSign, Users } from "lucide-react";
 
 export default function Contact() {
-  useEffect(() => {
-    document.title = "Contact Us - NJ Golf Carts";
-  }, []);
 
   const contactReasons = [
     {
@@ -37,8 +34,8 @@ export default function Contact() {
   return (
     <div>
       <SEOHead
-        title="Contact NJ Golf Carts - Sales, Service & Support | 1-844-844-6638"
-        description="Contact NJ Golf Carts for sales, service, and support. Call 1-844-844-6638 or visit our Newark location. Mon-Fri 9AM-5PM, Sat 9AM-5PM."
+        title="Contact NJ Golf Carts"
+        pageType="contact"
         keywords="contact NJ Golf Carts, phone number, location, hours, Newark New Jersey"
       />
       <Navigation />

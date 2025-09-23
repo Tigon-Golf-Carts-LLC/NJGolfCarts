@@ -53,8 +53,9 @@ export default function UnionCountyGolfCarts() {
   return (
     <div>
       <SEOHead
-        title="Union County Golf Carts - New Jersey's Premier Golf Cart Dealership"
-        description="Discover premium golf carts in Union County, NJ. Evolution & Denago electric golf carts with expert service, financing, and rentals. Serving all of Union County."
+        title="Union County Golf Carts"
+        pageType="county"
+        location="Union County"
         keywords="Union County golf carts, golf carts Union County NJ, electric golf carts Union County, golf cart dealer Union County"
       />
       <Navigation />

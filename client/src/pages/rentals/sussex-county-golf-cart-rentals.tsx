@@ -148,8 +148,10 @@ export default function SussexCountyGolfCartRentals() {
   return (
     <div className="min-h-screen bg-gray-50">
       <SEOHead
-        title="Sussex County Golf Cart Rentals - Daily, Weekly & Monthly | NJ Golf Carts"
-        description="Rent golf carts in Sussex County, New Jersey with flexible daily, weekly, and monthly plans. 4-seater, 6-seater, and utility carts available. Street legal with seat belts included."
+        title="Sussex County Golf Cart Rentals"
+        pageType="rentals"
+        location="Sussex County"
+        keywords="Sussex County golf cart rentals, daily rentals, weekly rentals, monthly rentals, New Jersey"
       />
       <Navigation />
       
